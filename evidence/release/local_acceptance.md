@@ -13,7 +13,7 @@
 - Browser authentication: PASS
 - Order lookup and follow-up: PASS
 - Ticket persistence after reconnecting: PASS
-- GitHub CI: Pending
+- GitHub CI: PASS (run 48534097876)
 
 Scope: Local portfolio prototype.
 Results reported by the project owner.
