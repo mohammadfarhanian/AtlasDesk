@@ -1,0 +1,22 @@
+L9.2 builder verification
+Reconstructed L1.3–L9.1 patches in order, then applied L9.2.
+Python syntax compile passed for app.py and ui_client.py.
+Streamlit 1.68.0 installation unavailable in builder; UI not executed.
+HTTP client mocked transport tests plus existing suite:
+..............s......................................................... [ 25%]
+........................................................................ [ 51%]
+...............ssss...................ssss.........ss................... [ 77%]
+................................................................         [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_advanced.py:92: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_hybrid.py:53: could not import 'rank_bm25': No module named 'rank_bm25'
+SKIPPED [1] tests/test_hybrid.py:63: could not import 'rank_bm25': No module named 'rank_bm25'
+SKIPPED [1] tests/test_hybrid.py:71: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_hybrid.py:103: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:86: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:102: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:117: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:131: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_security.py:71: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_security.py:94: Set ATLASDESK_TEST_DSN for real database tests
+269 passed, 11 skipped in 1.58s

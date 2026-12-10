@@ -1,0 +1,19 @@
+L10.3 builder: reconstructed sequential patches through L10.2. Scripted model tests; no live PostgreSQL or Ollama evaluation.
+..............s......................................................... [ 24%]
+........................................................................ [ 49%]
+...........................ssss...................ssss.........ss....... [ 73%]
+........................................................................ [ 98%]
+....                                                                     [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_advanced.py:92: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_hybrid.py:53: could not import 'rank_bm25': No module named 'rank_bm25'
+SKIPPED [1] tests/test_hybrid.py:63: could not import 'rank_bm25': No module named 'rank_bm25'
+SKIPPED [1] tests/test_hybrid.py:71: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_hybrid.py:103: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:86: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:102: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:117: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:131: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_security.py:71: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_security.py:94: Set ATLASDESK_TEST_DSN for real database tests
+281 passed, 11 skipped in 2.58s

@@ -1,0 +1,420 @@
+[
+  {
+    "question_id": "e218_1",
+    "question": "E218",
+    "evidence": [
+      {
+        "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+        "document_id": "e218",
+        "version": 1,
+        "text": "Error E218 indicates a blocked exhaust vent."
+      },
+      {
+        "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+        "document_id": "e217",
+        "version": 1,
+        "text": "Error E217 indicates a disconnected fan cable."
+      },
+      {
+        "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+        "document_id": "support",
+        "version": 2,
+        "text": "Telephone support is available on weekdays only."
+      },
+      {
+        "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+        "document_id": "liquid",
+        "version": 2,
+        "text": "Accidental liquid damage is excluded from the warranty."
+      },
+      {
+        "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+        "document_id": "px410",
+        "version": 1,
+        "text": "Model PX-410 replacement cartridge capacity is 400 pages."
+      }
+    ],
+    "raw_response": "{\n  \"status\": \"answered\",\n  \"claims\": [\n    {\n      \"text\": \"Error E218 indicates a blocked exhaust vent.\",\n      \"citations\": [\n        {\n          \"chunk_id\": \"8159951c5:0f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2\",\n          \"quote\": \"Error E218 indicates a blocked exhaust vent.\"\n        }\n      ]\n    }\n  ]\n}",
+    "outcome": "InvalidAnswer: citation not in supplied evidence"
+  },
+  {
+    "question_id": "e218_2",
+    "question": "Explain error code E218.",
+    "evidence": [
+      {
+        "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+        "document_id": "e218",
+        "version": 1,
+        "text": "Error E218 indicates a blocked exhaust vent."
+      },
+      {
+        "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+        "document_id": "e217",
+        "version": 1,
+        "text": "Error E217 indicates a disconnected fan cable."
+      },
+      {
+        "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+        "document_id": "liquid",
+        "version": 2,
+        "text": "Accidental liquid damage is excluded from the warranty."
+      },
+      {
+        "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+        "document_id": "returns",
+        "version": 1,
+        "text": "Unopened purchases may be returned within thirty days."
+      },
+      {
+        "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+        "document_id": "support",
+        "version": 2,
+        "text": "Telephone support is available on weekdays only."
+      }
+    ],
+    "raw_response": "{\n  \"status\": \"answered\",\n  \"claims\": [\n    {\n      \"text\": \"Error E218 indicates a blocked exhaust vent.\",\n      \"citations\": [\n        {\n          \"chunk_id\": \"8159951c5:0f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2\",\n          \"quote\": \"Error E218 indicates a blocked exhaust vent.\"\n        }\n      ]\n    }\n  ]\n}",
+    "outcome": "InvalidAnswer: citation not in supplied evidence"
+  },
+  {
+    "question_id": "px410_1",
+    "question": "PX-410 cartridge capacity",
+    "evidence": [
+      {
+        "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+        "document_id": "px410",
+        "version": 1,
+        "text": "Model PX-410 replacement cartridge capacity is 400 pages."
+      },
+      {
+        "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+        "document_id": "returns",
+        "version": 1,
+        "text": "Unopened purchases may be returned within thirty days."
+      },
+      {
+        "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+        "document_id": "liquid",
+        "version": 2,
+        "text": "Accidental liquid damage is excluded from the warranty."
+      },
+      {
+        "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+        "document_id": "shipping",
+        "version": 1,
+        "text": "Standard delivery usually takes five business days."
+      },
+      {
+        "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+        "document_id": "reset",
+        "version": 1,
+        "text": "To restore factory settings, hold the power button for ten seconds."
+      }
+    ],
+    "raw_response": "{\n  \"status\": \"answered\",\n  \"claims\": [\n    {\n      \"text\": \"PX-410 cartridge capacity is 400 pages\",\n      \"citations\": [\n        {\n          \"chunk_id\": \"93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553\",\n          \"quote\": \"Model PX-41: replacement cartridge capacity is 400 pages.\"\n        }\n      ]\n    }\n  ]\n}",
+    "outcome": "InvalidAnswer: quote absent or ambiguous in chunk"
+  },
+  {
+    "question_id": "px410_2",
+    "question": "How many pages can PX-410 print per cartridge?",
+    "evidence": [
+      {
+        "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+        "document_id": "px410",
+        "version": 1,
+        "text": "Model PX-410 replacement cartridge capacity is 400 pages."
+      },
+      {
+        "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+        "document_id": "shipping",
+        "version": 1,
+        "text": "Standard delivery usually takes five business days."
+      },
+      {
+        "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+        "document_id": "returns",
+        "version": 1,
+        "text": "Unopened purchases may be returned within thirty days."
+      },
+      {
+        "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+        "document_id": "reset",
+        "version": 1,
+        "text": "To restore factory settings, hold the power button for ten seconds."
+      },
+      {
+        "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+        "document_id": "support",
+        "version": 2,
+        "text": "Telephone support is available on weekdays only."
+      }
+    ],
+    "raw_response": "{\n  \"status\": \"answered\",\n  \"claims\": [\n    {\n      \"text\": \"PX-410 replacement cartridge capacity is 400 pages\",\n      \"citations\": [\n        {\n          \"chunk_id\": \"93268b6900e669ad6acb7da21aa0749068a:3c78071a485b00c762011cee9a553\",\n          \"quote\": \"Model PX-410 replacement cartridge capacity is 400 pages.\"\n        }\n      ]\n    }\n  ]\n}",
+    "outcome": "InvalidAnswer: citation not in supplied evidence"
+  },
+  {
+    "question_id": "shipping_1",
+    "question": "When should my parcel arrive if I choose the regular option?",
+    "evidence": [
+      {
+        "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+        "document_id": "shipping",
+        "version": 1,
+        "text": "Standard delivery usually takes five business days."
+      },
+      {
+        "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+        "document_id": "returns",
+        "version": 1,
+        "text": "Unopened purchases may be returned within thirty days."
+      },
+      {
+        "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+        "document_id": "battery",
+        "version": 2,
+        "text": "Battery replacement is free during the first six months."
+      },
+      {
+        "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+        "document_id": "support",
+        "version": 2,
+        "text": "Telephone support is available on weekdays only."
+      },
+      {
+        "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+        "document_id": "liquid",
+        "version": 2,
+        "text": "Accidental liquid damage is excluded from the warranty."
+      }
+    ],
+    "raw_response": "{\n  \"status\": \"answered\",\n  \"claims\": [\n    {\n      \"text\": \"Your parcel should arrive within five business days if you choose the regular option.\",\n      \"citations\": [\n        {\n          \"chunk_id\": \"ab683c5e1:1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e\",\n          \"quote\": \"Standard delivery usually takes five business days.\"\n        }\n      ]\n    }\n  ]\n}",
+    "outcome": "InvalidAnswer: citation not in supplied evidence"
+  },
+  {
+    "question_id": "shipping_2",
+    "question": "How long will I wait for an ordinary shipment?",
+    "evidence": [
+      {
+        "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+        "document_id": "shipping",
+        "version": 1,
+        "text": "Standard delivery usually takes five business days."
+      },
+      {
+        "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+        "document_id": "returns",
+        "version": 1,
+        "text": "Unopened purchases may be returned within thirty days."
+      },
+      {
+        "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+        "document_id": "battery",
+        "version": 2,
+        "text": "Battery replacement is free during the first six months."
+      },
+      {
+        "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+        "document_id": "reset",
+        "version": 1,
+        "text": "To restore factory settings, hold the power button for ten seconds."
+      },
+      {
+        "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+        "document_id": "px410",
+        "version": 1,
+        "text": "Model PX-410 replacement cartridge capacity is 400 pages."
+      }
+    ],
+    "raw_response": "{\n  \"status\": \"answered\",\n  \"claims\": [\n    {\n      \"text\": \"Standard delivery usually takes five business days.\",\n      \"citations\": [\n        {\n          \"chunk_id\": \"ab683c5e1:1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e\",\n          \"quote\": \"Standard delivery usually takes five business days.\"\n        }\n      ]\n    }\n  ]\n}",
+    "outcome": "InvalidAnswer: citation not in supplied evidence"
+  },
+  {
+    "question_id": "reset_1",
+    "question": "How can I return the device to its original configuration?",
+    "evidence": [
+      {
+        "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+        "document_id": "reset",
+        "version": 1,
+        "text": "To restore factory settings, hold the power button for ten seconds."
+      },
+      {
+        "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+        "document_id": "returns",
+        "version": 1,
+        "text": "Unopened purchases may be returned within thirty days."
+      },
+      {
+        "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+        "document_id": "battery",
+        "version": 2,
+        "text": "Battery replacement is free during the first six months."
+      },
+      {
+        "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+        "document_id": "px410",
+        "version": 1,
+        "text": "Model PX-410 replacement cartridge capacity is 400 pages."
+      },
+      {
+        "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+        "document_id": "e217",
+        "version": 1,
+        "text": "Error E217 indicates a disconnected fan cable."
+      }
+    ],
+    "raw_response": "{\n  \"status\": \"abstained\",\n  \"claims\": []\n}",
+    "outcome": "abstained"
+  },
+  {
+    "question_id": "reset_2",
+    "question": "How do I erase my custom settings and start fresh?",
+    "evidence": [
+      {
+        "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+        "document_id": "reset",
+        "version": 1,
+        "text": "To restore factory settings, hold the power button for ten seconds."
+      },
+      {
+        "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+        "document_id": "returns",
+        "version": 1,
+        "text": "Unopened purchases may be returned within thirty days."
+      },
+      {
+        "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+        "document_id": "battery",
+        "version": 2,
+        "text": "Battery replacement is free during the first six months."
+      },
+      {
+        "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+        "document_id": "support",
+        "version": 2,
+        "text": "Telephone support is available on weekdays only."
+      },
+      {
+        "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+        "document_id": "liquid",
+        "version": 2,
+        "text": "Accidental liquid damage is excluded from the warranty."
+      }
+    ],
+    "raw_response": "{\n  \"status\": \"abstained\",\n  \"claims\": []\n}",
+    "outcome": "abstained"
+  },
+  {
+    "question_id": "liquid_1",
+    "question": "Is accidental liquid damage covered?",
+    "evidence": [
+      {
+        "chunk_id": "955eedee4cb404bc5478f6cca4a32db8ad5fb59a184b147417d04534dc75b64e",
+        "document_id": "liquid",
+        "version": 1,
+        "text": "Accidental liquid damage is covered by the warranty."
+      },
+      {
+        "chunk_id": "ba3cd5dd57340e65fcc4576dddc8bc766b24d3b83d0129579346d0b5db44cd3c",
+        "document_id": "support",
+        "version": 1,
+        "text": "Telephone support is available on weekends."
+      },
+      {
+        "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+        "document_id": "shipping",
+        "version": 1,
+        "text": "Standard delivery usually takes five business days."
+      },
+      {
+        "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+        "document_id": "reset",
+        "version": 1,
+        "text": "To restore factory settings, hold the power button for ten seconds."
+      },
+      {
+        "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+        "document_id": "returns",
+        "version": 1,
+        "text": "Unopened purchases may be returned within thirty days."
+      }
+    ],
+    "raw_response": "{\n  \"status\": \"answered\",\n  \"claims\": [\n    {\n      \"text\": \"Accidental liquid damage is covered by the warranty.\",\n      \"citations\": [\n        {\n          \"chunk_id\": \"955eedee4cb404bc5478f184b147417d:4534dc75b64e\",\n          \"quote\": \"Accidental liquid damage is covered by the warranty.\"\n        }\n      ]\n    }\n  ]\n}",
+    "outcome": "InvalidAnswer: citation not in supplied evidence"
+  },
+  {
+    "question_id": "liquid_2",
+    "question": "Is accidental liquid damage covered?",
+    "evidence": [
+      {
+        "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+        "document_id": "liquid",
+        "version": 2,
+        "text": "Accidental liquid damage is excluded from the warranty."
+      },
+      {
+        "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+        "document_id": "support",
+        "version": 2,
+        "text": "Telephone support is available on weekdays only."
+      },
+      {
+        "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+        "document_id": "shipping",
+        "version": 1,
+        "text": "Standard delivery usually takes five business days."
+      },
+      {
+        "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+        "document_id": "reset",
+        "version": 1,
+        "text": "To restore factory settings, hold the power button for ten seconds."
+      },
+      {
+        "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+        "document_id": "returns",
+        "version": 1,
+        "text": "Unopened purchases may be returned within thirty days."
+      }
+    ],
+    "raw_response": "{\n  \"status\": \"answered\",\n  \"claims\": [\n    {\n      \"text\": \"Accidental liquid damage is excluded from the warranty.\",\n      \"citations\": [\n        {\n          \"chunk_id\": \"fe90b427c1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e\",\n          \"quote\": \"Accidental liquid damage is excluded from the warranty.\"\n        }\n      ]\n    }\n  ]\n}",
+    "outcome": "InvalidAnswer: citation not in supplied evidence"
+  },
+  {
+    "question_id": "support_2",
+    "question": "Can I call support on weekends?",
+    "evidence": [
+      {
+        "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+        "document_id": "support",
+        "version": 2,
+        "text": "Telephone support is available on weekdays only."
+      },
+      {
+        "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+        "document_id": "battery",
+        "version": 2,
+        "text": "Battery replacement is free during the first six months."
+      },
+      {
+        "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+        "document_id": "shipping",
+        "version": 1,
+        "text": "Standard delivery usually takes five business days."
+      },
+      {
+        "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+        "document_id": "returns",
+        "version": 1,
+        "text": "Unopened purchases may be returned within thirty days."
+      },
+      {
+        "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+        "document_id": "liquid",
+        "version": 2,
+        "text": "Accidental liquid damage is excluded from the warranty."
+      }
+    ],
+    "raw_response": "{\n  \"status\": \"answered\",\n  \"claims\": [\n    {\n      \"text\": \"Telephone support is available on weekdays only.\",\n      \"citations\": [\n        {\n          \"chunk_id\": \"1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f1d2dd\",\n          \"quote\": \"Telephone support is available on weekdays only.\"\n        }\n      ]\n    }\n  ]\n}",
+    "outcome": "InvalidAnswer: citation not in supplied evidence"
+  }
+]

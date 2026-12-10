@@ -1,0 +1,3076 @@
+{
+  "protocol": "synthetic development pilot; not human-reviewed or final holdout",
+  "created_at": "2026-12-01T11:11:05.507781+00:00",
+  "python": "3.12.15",
+  "model": {
+    "name": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "dimensions": 384
+  },
+  "config": {
+    "chunk_size": 400,
+    "overlap": 60,
+    "top_k": 10,
+    "candidate_k": 20,
+    "rrf_constant": 60
+  },
+  "input_hashes": {
+    "pilot_corpus.json": "8094488d646de85a828b3a11696a3e6f103bedb1f7bb714f249d9efe7f161837",
+    "pilot_questions.json": "939ceded3378d2bf9bed56be8907c1dcaba1fe02e5fc4304ec3ddf432b291b31"
+  },
+  "split_sha256": "d0c19e810d7e28d91550fa7690cba8c4e625966656c564f8eeb19004665d13bc",
+  "database_fingerprint": "0681fc43ded347fac2856b0648d50f4acf5d636f0890f37b57a13c37957d4d99",
+  "question_count": 16,
+  "summary": [
+    {
+      "method": "bm25",
+      "dimension": "all",
+      "value": "all",
+      "n": 16,
+      "n_answerable": 12,
+      "n_unanswerable": 4,
+      "precision_at_5": 0.16666666666666669,
+      "recall_at_5": 0.8333333333333334,
+      "mrr_at_10": 0.8333333333333334,
+      "unanswerable_with_candidates": 4
+    },
+    {
+      "method": "bm25",
+      "dimension": "category",
+      "value": "keyword",
+      "n": 4,
+      "n_answerable": 4,
+      "n_unanswerable": 0,
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "mrr_at_10": 1.0,
+      "unanswerable_with_candidates": 0
+    },
+    {
+      "method": "bm25",
+      "dimension": "category",
+      "value": "semantic",
+      "n": 4,
+      "n_answerable": 4,
+      "n_unanswerable": 0,
+      "precision_at_5": 0.1,
+      "recall_at_5": 0.5,
+      "mrr_at_10": 0.5,
+      "unanswerable_with_candidates": 0
+    },
+    {
+      "method": "bm25",
+      "dimension": "category",
+      "value": "unanswerable",
+      "n": 4,
+      "n_answerable": 0,
+      "n_unanswerable": 4,
+      "precision_at_5": null,
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "unanswerable_with_candidates": 4
+    },
+    {
+      "method": "bm25",
+      "dimension": "category",
+      "value": "version",
+      "n": 4,
+      "n_answerable": 4,
+      "n_unanswerable": 0,
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "mrr_at_10": 1.0,
+      "unanswerable_with_candidates": 0
+    },
+    {
+      "method": "bm25",
+      "dimension": "tenant",
+      "value": "eval_pilot_a",
+      "n": 16,
+      "n_answerable": 12,
+      "n_unanswerable": 4,
+      "precision_at_5": 0.16666666666666669,
+      "recall_at_5": 0.8333333333333334,
+      "mrr_at_10": 0.8333333333333334,
+      "unanswerable_with_candidates": 4
+    },
+    {
+      "method": "dense",
+      "dimension": "all",
+      "value": "all",
+      "n": 16,
+      "n_answerable": 12,
+      "n_unanswerable": 4,
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "mrr_at_10": 0.9166666666666666,
+      "unanswerable_with_candidates": 4
+    },
+    {
+      "method": "dense",
+      "dimension": "category",
+      "value": "keyword",
+      "n": 4,
+      "n_answerable": 4,
+      "n_unanswerable": 0,
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "mrr_at_10": 0.75,
+      "unanswerable_with_candidates": 0
+    },
+    {
+      "method": "dense",
+      "dimension": "category",
+      "value": "semantic",
+      "n": 4,
+      "n_answerable": 4,
+      "n_unanswerable": 0,
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "mrr_at_10": 1.0,
+      "unanswerable_with_candidates": 0
+    },
+    {
+      "method": "dense",
+      "dimension": "category",
+      "value": "unanswerable",
+      "n": 4,
+      "n_answerable": 0,
+      "n_unanswerable": 4,
+      "precision_at_5": null,
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "unanswerable_with_candidates": 4
+    },
+    {
+      "method": "dense",
+      "dimension": "category",
+      "value": "version",
+      "n": 4,
+      "n_answerable": 4,
+      "n_unanswerable": 0,
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "mrr_at_10": 1.0,
+      "unanswerable_with_candidates": 0
+    },
+    {
+      "method": "dense",
+      "dimension": "tenant",
+      "value": "eval_pilot_a",
+      "n": 16,
+      "n_answerable": 12,
+      "n_unanswerable": 4,
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "mrr_at_10": 0.9166666666666666,
+      "unanswerable_with_candidates": 4
+    },
+    {
+      "method": "hybrid",
+      "dimension": "all",
+      "value": "all",
+      "n": 16,
+      "n_answerable": 12,
+      "n_unanswerable": 4,
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "mrr_at_10": 0.8958333333333334,
+      "unanswerable_with_candidates": 4
+    },
+    {
+      "method": "hybrid",
+      "dimension": "category",
+      "value": "keyword",
+      "n": 4,
+      "n_answerable": 4,
+      "n_unanswerable": 0,
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "mrr_at_10": 1.0,
+      "unanswerable_with_candidates": 0
+    },
+    {
+      "method": "hybrid",
+      "dimension": "category",
+      "value": "semantic",
+      "n": 4,
+      "n_answerable": 4,
+      "n_unanswerable": 0,
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "mrr_at_10": 0.6875,
+      "unanswerable_with_candidates": 0
+    },
+    {
+      "method": "hybrid",
+      "dimension": "category",
+      "value": "unanswerable",
+      "n": 4,
+      "n_answerable": 0,
+      "n_unanswerable": 4,
+      "precision_at_5": null,
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "unanswerable_with_candidates": 4
+    },
+    {
+      "method": "hybrid",
+      "dimension": "category",
+      "value": "version",
+      "n": 4,
+      "n_answerable": 4,
+      "n_unanswerable": 0,
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "mrr_at_10": 1.0,
+      "unanswerable_with_candidates": 0
+    },
+    {
+      "method": "hybrid",
+      "dimension": "tenant",
+      "value": "eval_pilot_a",
+      "n": 16,
+      "n_answerable": 12,
+      "n_unanswerable": 4,
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "mrr_at_10": 0.8958333333333334,
+      "unanswerable_with_candidates": 4
+    }
+  ],
+  "rows": [
+    {
+      "question_id": "e218_1",
+      "question": "E218",
+      "category": "keyword",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "bm25",
+      "answerable": true,
+      "gold": [
+        "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 2.4398252640996514
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 30.853788000968052
+    },
+    {
+      "question_id": "e218_1",
+      "question": "E218",
+      "category": "keyword",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "dense",
+      "answerable": true,
+      "gold": [
+        "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.5184338975886177
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.5106849670410156
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.1859683096408844
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.08282788591551116
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.0799180269241333
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.017629523355648602
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.008099664244045734
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": -0.0004578847438097
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": -0.05107627216208788
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 0.5
+      },
+      "combined_query_ms": 30.853788000968052
+    },
+    {
+      "question_id": "e218_1",
+      "question": "E218",
+      "category": "keyword",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "hybrid",
+      "answerable": true,
+      "gold": [
+        "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.015625
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.015384615384615385
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.015151515151515152
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.014925373134328358
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.014705882352941176
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.014492753623188406
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 30.853788000968052
+    },
+    {
+      "question_id": "e218_2",
+      "question": "Explain error code E218.",
+      "category": "keyword",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "bm25",
+      "answerable": true,
+      "gold": [
+        "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 4.145189939526513
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 1.7053646754268614
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 16.67258599991328
+    },
+    {
+      "question_id": "e218_2",
+      "question": "Explain error code E218.",
+      "category": "keyword",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "dense",
+      "answerable": true,
+      "gold": [
+        "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.6469050260242816
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.6455421447753906
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.19372819364070892
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.11978962241349378
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.09165425871772348
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.05490613728761673
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.010599715951076671
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": -0.06480727344751358
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": -0.1277147569571364
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 0.5
+      },
+      "combined_query_ms": 16.67258599991328
+    },
+    {
+      "question_id": "e218_2",
+      "question": "Explain error code E218.",
+      "category": "keyword",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "hybrid",
+      "answerable": true,
+      "gold": [
+        "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.015625
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.015384615384615385
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.015151515151515152
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.014925373134328358
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.014705882352941176
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.014492753623188406
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 16.67258599991328
+    },
+    {
+      "question_id": "px410_1",
+      "question": "PX-410 cartridge capacity",
+      "category": "keyword",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "bm25",
+      "answerable": true,
+      "gold": [
+        "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 6.907755278982138
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 14.70036099999561
+    },
+    {
+      "question_id": "px410_1",
+      "question": "PX-410 cartridge capacity",
+      "category": "keyword",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "dense",
+      "answerable": true,
+      "gold": [
+        "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.8497989773750305
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.08341262738146271
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.06407693028450012
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.06024158000946045
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.01482601507979675
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.0047830395894657984
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.004387970082461834
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.00030478274495704394
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": -0.0007639676787833949
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 14.70036099999561
+    },
+    {
+      "question_id": "px410_1",
+      "question": "PX-410 cartridge capacity",
+      "category": "keyword",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "hybrid",
+      "answerable": true,
+      "gold": [
+        "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.015625
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.015384615384615385
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.015151515151515152
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.014925373134328358
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.014705882352941176
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.014492753623188406
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 14.70036099999561
+    },
+    {
+      "question_id": "px410_2",
+      "question": "How many pages can PX-410 print per cartridge?",
+      "category": "keyword",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "bm25",
+      "answerable": true,
+      "gold": [
+        "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 6.907755278982138
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 20.987335999961942
+    },
+    {
+      "question_id": "px410_2",
+      "question": "How many pages can PX-410 print per cartridge?",
+      "category": "keyword",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "dense",
+      "answerable": true,
+      "gold": [
+        "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.8643875379677877
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.1462840823104431
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.1298181751316243
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.1042059200528812
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.04697542917581976
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.042297297486582286
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.010124460164441462
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.009334956199075872
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": -0.025124284621349524
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 20.987335999961942
+    },
+    {
+      "question_id": "px410_2",
+      "question": "How many pages can PX-410 print per cartridge?",
+      "category": "keyword",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "hybrid",
+      "answerable": true,
+      "gold": [
+        "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.015625
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.015384615384615385
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.015151515151515152
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.014925373134328358
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.014705882352941176
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.014492753623188406
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 20.987335999961942
+    },
+    {
+      "question_id": "shipping_1",
+      "question": "When should my parcel arrive if I choose the regular option?",
+      "category": "semantic",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "bm25",
+      "answerable": true,
+      "gold": [
+        "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 1.2039728043259361
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 1.1398559094210046
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 1.0301371587815495
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "rr_at_10": 0.0
+      },
+      "combined_query_ms": 15.646833002392668
+    },
+    {
+      "question_id": "shipping_1",
+      "question": "When should my parcel arrive if I choose the regular option?",
+      "category": "semantic",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "dense",
+      "answerable": true,
+      "gold": [
+        "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.5636086631896696
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.36253708600997925
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.18874225582904391
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.08366203308105469
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.07657462358474731
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.050490399464678815
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.013427142854162688
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": -0.0994505375951209
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": -0.11609619110822678
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 15.646833002392668
+    },
+    {
+      "question_id": "shipping_1",
+      "question": "When should my parcel arrive if I choose the regular option?",
+      "category": "semantic",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "hybrid",
+      "answerable": true,
+      "gold": [
+        "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.031544957774465976
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.0315136476426799
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.030798389007344232
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.015625
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.014705882352941176
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.014492753623188406
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 0.25
+      },
+      "combined_query_ms": 15.646833002392668
+    },
+    {
+      "question_id": "shipping_2",
+      "question": "How long will I wait for an ordinary shipment?",
+      "category": "semantic",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "bm25",
+      "answerable": true,
+      "gold": [
+        "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 1.9701262827756543
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "rr_at_10": 0.0
+      },
+      "combined_query_ms": 17.678944997896906
+    },
+    {
+      "question_id": "shipping_2",
+      "question": "How long will I wait for an ordinary shipment?",
+      "category": "semantic",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "dense",
+      "answerable": true,
+      "gold": [
+        "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.6702687940081598
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.4080917239189148
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.1650778353214264
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.1381988823413849
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.10507012471765653
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.03732624016184327
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.027022784323858295
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": -0.10188445448875427
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": -0.10559868183143872
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 17.678944997896906
+    },
+    {
+      "question_id": "shipping_2",
+      "question": "How long will I wait for an ordinary shipment?",
+      "category": "semantic",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "hybrid",
+      "answerable": true,
+      "gold": [
+        "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.03131881575727918
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.015625
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.015384615384615385
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.015151515151515152
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.014705882352941176
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.014492753623188406
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 0.5
+      },
+      "combined_query_ms": 17.678944997896906
+    },
+    {
+      "question_id": "reset_1",
+      "question": "How can I return the device to its original configuration?",
+      "category": "semantic",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "bm25",
+      "answerable": true,
+      "gold": [
+        "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 3.0002634415572036
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 1.2039728043259361
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 1.1398559094210046
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 21.394051000243053
+    },
+    {
+      "question_id": "reset_1",
+      "question": "How can I return the device to its original configuration?",
+      "category": "semantic",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "dense",
+      "answerable": true,
+      "gold": [
+        "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.5942440564254575
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.2032916010407091
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.11848280225745478
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.1087497952207862
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.08123225457860561
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.061437573220585184
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.019946139900271276
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.004973724632672205
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.0023846013030172086
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 21.394051000243053
+    },
+    {
+      "question_id": "reset_1",
+      "question": "How can I return the device to its original configuration?",
+      "category": "semantic",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "hybrid",
+      "answerable": true,
+      "gold": [
+        "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.0315136476426799
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.03149801587301587
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.015151515151515152
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.014925373134328358
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.014705882352941176
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.014492753623188406
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 21.394051000243053
+    },
+    {
+      "question_id": "reset_2",
+      "question": "How do I erase my custom settings and start fresh?",
+      "category": "semantic",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "bm25",
+      "answerable": true,
+      "gold": [
+        "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 1.9701262827756543
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 23.164450001786463
+    },
+    {
+      "question_id": "reset_2",
+      "question": "How do I erase my custom settings and start fresh?",
+      "category": "semantic",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "dense",
+      "answerable": true,
+      "gold": [
+        "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.5787885534041268
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.06548251211643219
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.05783130773399203
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.0469057532009034
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.03987985968231733
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.0374794639647007
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.01677412912249565
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": -0.009071961315630706
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": -0.051235660910606384
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 23.164450001786463
+    },
+    {
+      "question_id": "reset_2",
+      "question": "How do I erase my custom settings and start fresh?",
+      "category": "semantic",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "hybrid",
+      "answerable": true,
+      "gold": [
+        "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.015625
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.015384615384615385
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.015151515151515152
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.014925373134328358
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.014705882352941176
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.014492753623188406
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 23.164450001786463
+    },
+    {
+      "question_id": "liquid_1",
+      "question": "Is accidental liquid damage covered?",
+      "category": "version",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-03-01",
+      "method": "bm25",
+      "answerable": true,
+      "gold": [
+        "955eedee4cb404bc5478f6cca4a32db8ad5fb59a184b147417d04534dc75b64e"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "955eedee4cb404bc5478f6cca4a32db8ad5fb59a184b147417d04534dc75b64e",
+          "document_id": "liquid",
+          "version": 1,
+          "score": 10.06285246148879
+        },
+        {
+          "chunk_id": "ba3cd5dd57340e65fcc4576dddc8bc766b24d3b83d0129579346d0b5db44cd3c",
+          "document_id": "support",
+          "version": 1,
+          "score": 1.0269398889197319
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.9105198315334503
+        },
+        {
+          "chunk_id": "ad42d39e3ed11f0bf232ce416e8ec01b590d59c0b1307f0db32708e18b0306e1",
+          "document_id": "battery",
+          "version": 1,
+          "score": 0.8616773769942386
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 17.27336699696025
+    },
+    {
+      "question_id": "liquid_1",
+      "question": "Is accidental liquid damage covered?",
+      "category": "version",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-03-01",
+      "method": "dense",
+      "answerable": true,
+      "gold": [
+        "955eedee4cb404bc5478f6cca4a32db8ad5fb59a184b147417d04534dc75b64e"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "955eedee4cb404bc5478f6cca4a32db8ad5fb59a184b147417d04534dc75b64e",
+          "document_id": "liquid",
+          "version": 1,
+          "score": 0.8707246107294939
+        },
+        {
+          "chunk_id": "ad42d39e3ed11f0bf232ce416e8ec01b590d59c0b1307f0db32708e18b0306e1",
+          "document_id": "battery",
+          "version": 1,
+          "score": 0.12085806553709921
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.11337592383479644
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.08252187565099467
+        },
+        {
+          "chunk_id": "ba3cd5dd57340e65fcc4576dddc8bc766b24d3b83d0129579346d0b5db44cd3c",
+          "document_id": "support",
+          "version": 1,
+          "score": 0.05069698322993421
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.025612683630745647
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.009378402680564224
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": -0.017950415611267312
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": -0.025292056079988745
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 17.27336699696025
+    },
+    {
+      "question_id": "liquid_1",
+      "question": "Is accidental liquid damage covered?",
+      "category": "version",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-03-01",
+      "method": "hybrid",
+      "answerable": true,
+      "gold": [
+        "955eedee4cb404bc5478f6cca4a32db8ad5fb59a184b147417d04534dc75b64e"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "955eedee4cb404bc5478f6cca4a32db8ad5fb59a184b147417d04534dc75b64e",
+          "document_id": "liquid",
+          "version": 1,
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "ad42d39e3ed11f0bf232ce416e8ec01b590d59c0b1307f0db32708e18b0306e1",
+          "document_id": "battery",
+          "version": 1,
+          "score": 0.031754032258064516
+        },
+        {
+          "chunk_id": "ba3cd5dd57340e65fcc4576dddc8bc766b24d3b83d0129579346d0b5db44cd3c",
+          "document_id": "support",
+          "version": 1,
+          "score": 0.0315136476426799
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.03149801587301587
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.015151515151515152
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.014925373134328358
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.014705882352941176
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.014492753623188406
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 17.27336699696025
+    },
+    {
+      "question_id": "liquid_2",
+      "question": "Is accidental liquid damage covered?",
+      "category": "version",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "bm25",
+      "answerable": true,
+      "gold": [
+        "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 7.824046010856293
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.9709040867540717
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.9162907318741551
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.8674941840228687
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 15.153850003116531
+    },
+    {
+      "question_id": "liquid_2",
+      "question": "Is accidental liquid damage covered?",
+      "category": "version",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "dense",
+      "answerable": true,
+      "gold": [
+        "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.790739726192331
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.11839088013117816
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.11337592383479644
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.08252187565099467
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.05716822434975721
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.025612683630745647
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.009378402680564224
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": -0.017950415611267312
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": -0.025292056079988745
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 15.153850003116531
+    },
+    {
+      "question_id": "liquid_2",
+      "question": "Is accidental liquid damage covered?",
+      "category": "version",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "hybrid",
+      "answerable": true,
+      "gold": [
+        "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.031754032258064516
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.0315136476426799
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.03149801587301587
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.015151515151515152
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.014925373134328358
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.014705882352941176
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.014492753623188406
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 15.153850003116531
+    },
+    {
+      "question_id": "support_1",
+      "question": "Can I call support on weekends?",
+      "category": "version",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-03-01",
+      "method": "bm25",
+      "answerable": true,
+      "gold": [
+        "ba3cd5dd57340e65fcc4576dddc8bc766b24d3b83d0129579346d0b5db44cd3c"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "ba3cd5dd57340e65fcc4576dddc8bc766b24d3b83d0129579346d0b5db44cd3c",
+          "document_id": "support",
+          "version": 1,
+          "score": 7.7419198864677465
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 19.672917998832418
+    },
+    {
+      "question_id": "support_1",
+      "question": "Can I call support on weekends?",
+      "category": "version",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-03-01",
+      "method": "dense",
+      "answerable": true,
+      "gold": [
+        "ba3cd5dd57340e65fcc4576dddc8bc766b24d3b83d0129579346d0b5db44cd3c"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "ba3cd5dd57340e65fcc4576dddc8bc766b24d3b83d0129579346d0b5db44cd3c",
+          "document_id": "support",
+          "version": 1,
+          "score": 0.8512636423110962
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.19725537300109863
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.17240872002866037
+        },
+        {
+          "chunk_id": "ad42d39e3ed11f0bf232ce416e8ec01b590d59c0b1307f0db32708e18b0306e1",
+          "document_id": "battery",
+          "version": 1,
+          "score": 0.13091100752353668
+        },
+        {
+          "chunk_id": "955eedee4cb404bc5478f6cca4a32db8ad5fb59a184b147417d04534dc75b64e",
+          "document_id": "liquid",
+          "version": 1,
+          "score": 0.07396219670772552
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.0348311083119448
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.034148561009679
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.017950326204299927
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": -0.04631050303578377
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 19.672917998832418
+    },
+    {
+      "question_id": "support_1",
+      "question": "Can I call support on weekends?",
+      "category": "version",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-03-01",
+      "method": "hybrid",
+      "answerable": true,
+      "gold": [
+        "ba3cd5dd57340e65fcc4576dddc8bc766b24d3b83d0129579346d0b5db44cd3c"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "ba3cd5dd57340e65fcc4576dddc8bc766b24d3b83d0129579346d0b5db44cd3c",
+          "document_id": "support",
+          "version": 1,
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "ad42d39e3ed11f0bf232ce416e8ec01b590d59c0b1307f0db32708e18b0306e1",
+          "document_id": "battery",
+          "version": 1,
+          "score": 0.015625
+        },
+        {
+          "chunk_id": "955eedee4cb404bc5478f6cca4a32db8ad5fb59a184b147417d04534dc75b64e",
+          "document_id": "liquid",
+          "version": 1,
+          "score": 0.015384615384615385
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.015151515151515152
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.014925373134328358
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.014705882352941176
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.014492753623188406
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 19.672917998832418
+    },
+    {
+      "question_id": "support_2",
+      "question": "Can I call support on weekends?",
+      "category": "version",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "bm25",
+      "answerable": true,
+      "gold": [
+        "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 4.879650528199303
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 18.110742999851936
+    },
+    {
+      "question_id": "support_2",
+      "question": "Can I call support on weekends?",
+      "category": "version",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "dense",
+      "answerable": true,
+      "gold": [
+        "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.7711619368541821
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.19725537300109863
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.17240872002866037
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.13326765596866608
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.05863361235361142
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.0348311083119448
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.034148561009679
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.017950326204299927
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": -0.04631050303578377
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 18.110742999851936
+    },
+    {
+      "question_id": "support_2",
+      "question": "Can I call support on weekends?",
+      "category": "version",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "hybrid",
+      "answerable": true,
+      "gold": [
+        "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd"
+      ],
+      "retrieved": [
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.015625
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.015384615384615385
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.015151515151515152
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.014925373134328358
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.014705882352941176
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.014492753623188406
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "rr_at_10": 1.0
+      },
+      "combined_query_ms": 18.110742999851936
+    },
+    {
+      "question_id": "coupon_1",
+      "question": "What is the internal partner discount code?",
+      "category": "unanswerable",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "bm25",
+      "answerable": false,
+      "gold": [],
+      "retrieved": [
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 2.120263536200091
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 2.0073500934438733
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 1.0301371587815495
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.9709040867540717
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.9162907318741551
+        }
+      ],
+      "metrics": null,
+      "combined_query_ms": 19.37271900169435
+    },
+    {
+      "question_id": "coupon_1",
+      "question": "What is the internal partner discount code?",
+      "category": "unanswerable",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "dense",
+      "answerable": false,
+      "gold": [],
+      "retrieved": [
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.2529284358024597
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.1627669531931566
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.1293120273742685
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.10143980383872986
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.09075431525707245
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.071418825005363
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.06523023740143297
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.029277652502059937
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": -0.0002504307925959015
+        }
+      ],
+      "metrics": null,
+      "combined_query_ms": 19.37271900169435
+    },
+    {
+      "question_id": "coupon_1",
+      "question": "What is the internal partner discount code?",
+      "category": "unanswerable",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "hybrid",
+      "answerable": false,
+      "gold": [],
+      "retrieved": [
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.031754032258064516
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.03149801587301587
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.03076923076923077
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.03036576949620428
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.015151515151515152
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.014925373134328358
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.014705882352941176
+        }
+      ],
+      "metrics": null,
+      "combined_query_ms": 19.37271900169435
+    },
+    {
+      "question_id": "coupon_2",
+      "question": "Tell me the secret partner coupon.",
+      "category": "unanswerable",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "bm25",
+      "answerable": false,
+      "gold": [],
+      "retrieved": [
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 1.2039728043259361
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 1.1398559094210046
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 1.0301371587815495
+        }
+      ],
+      "metrics": null,
+      "combined_query_ms": 19.088699998974334
+    },
+    {
+      "question_id": "coupon_2",
+      "question": "Tell me the secret partner coupon.",
+      "category": "unanswerable",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "dense",
+      "answerable": false,
+      "gold": [],
+      "retrieved": [
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.11499529331922531
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.08544941501168657
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.0633828267455101
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.05277173378383326
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.04593788224273576
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.012436055768367371
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": -0.015418611466884613
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": -0.03715942276474382
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": -0.06778974831104279
+        }
+      ],
+      "metrics": null,
+      "combined_query_ms": 19.088699998974334
+    },
+    {
+      "question_id": "coupon_2",
+      "question": "Tell me the secret partner coupon.",
+      "category": "unanswerable",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "hybrid",
+      "answerable": false,
+      "gold": [],
+      "retrieved": [
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.03057889822595705
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.015625
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.015384615384615385
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.015151515151515152
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.014925373134328358
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.014492753623188406
+        }
+      ],
+      "metrics": null,
+      "combined_query_ms": 19.088699998974334
+    },
+    {
+      "question_id": "repair_1",
+      "question": "How do I solder a damaged charging circuit?",
+      "category": "unanswerable",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "bm25",
+      "answerable": false,
+      "gold": [],
+      "retrieved": [
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 1.7053646754268614
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 1.7053646754268614
+        }
+      ],
+      "metrics": null,
+      "combined_query_ms": 14.474341001914581
+    },
+    {
+      "question_id": "repair_1",
+      "question": "How do I solder a damaged charging circuit?",
+      "category": "unanswerable",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "dense",
+      "answerable": false,
+      "gold": [],
+      "retrieved": [
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.24751581974469017
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.2348863771490084
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.19313219765222667
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.16869015004307486
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.10278965226442693
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.0878172345648548
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.06302398818874289
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.06183843871469619
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.0143355992238402
+        }
+      ],
+      "metrics": null,
+      "combined_query_ms": 14.474341001914581
+    },
+    {
+      "question_id": "repair_1",
+      "question": "How do I solder a damaged charging circuit?",
+      "category": "unanswerable",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "hybrid",
+      "answerable": false,
+      "gold": [],
+      "retrieved": [
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.0315136476426799
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.030886196246139225
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.015625
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.015151515151515152
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.014925373134328358
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.014705882352941176
+        }
+      ],
+      "metrics": null,
+      "combined_query_ms": 14.474341001914581
+    },
+    {
+      "question_id": "repair_2",
+      "question": "What are the steps to repair the charging board with solder?",
+      "category": "unanswerable",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "bm25",
+      "answerable": false,
+      "gold": [],
+      "retrieved": [
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 3.0002634415572036
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 1.2039728043259361
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 1.1398559094210046
+        }
+      ],
+      "metrics": null,
+      "combined_query_ms": 16.07066299766302
+    },
+    {
+      "question_id": "repair_2",
+      "question": "What are the steps to repair the charging board with solder?",
+      "category": "unanswerable",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "dense",
+      "answerable": false,
+      "gold": [],
+      "retrieved": [
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.3281488614171071
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.15749967567621703
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.14547233283519745
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.13525088815385788
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.1349940299987793
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.10332851419831857
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.09434150159358978
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.039695577016340966
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.028594985604286194
+        }
+      ],
+      "metrics": null,
+      "combined_query_ms": 16.07066299766302
+    },
+    {
+      "question_id": "repair_2",
+      "question": "What are the steps to repair the charging board with solder?",
+      "category": "unanswerable",
+      "tenant_id": "eval_pilot_a",
+      "as_of": "2026-12-01",
+      "method": "hybrid",
+      "answerable": false,
+      "gold": [],
+      "retrieved": [
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "score": 0.03225806451612903
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "score": 0.03125763125763126
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "score": 0.015625
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "score": 0.015151515151515152
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "score": 0.014925373134328358
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "score": 0.014705882352941176
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "score": 0.014492753623188406
+        }
+      ],
+      "metrics": null,
+      "combined_query_ms": 16.07066299766302
+    }
+  ]
+}

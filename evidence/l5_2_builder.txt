@@ -1,0 +1,15 @@
+Builder: Python Python 3.13.5
+Reconstructed prior ZIPs L1.3, L2.3, L4.2, L4.3; additive L5.2 patch.
+....................................ssss.......ssss                      [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_hybrid.py:53: could not import 'rank_bm25': No module named 'rank_bm25'
+SKIPPED [1] tests/test_hybrid.py:63: could not import 'rank_bm25': No module named 'rank_bm25'
+SKIPPED [1] tests/test_hybrid.py:71: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_hybrid.py:103: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:86: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:102: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:117: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:131: Set ATLASDESK_TEST_DSN for real database tests
+43 passed, 8 skipped in 0.30s
+
+Actual pilot PDF generation and repeatability verified by test; no PostgreSQL or real MiniLM run in builder.

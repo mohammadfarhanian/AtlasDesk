@@ -1,0 +1,350 @@
+[
+  {
+    "id": "e217_1",
+    "group": "e217",
+    "category": "keyword",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-12-01",
+    "question": "E217",
+    "relevant": [
+      {
+        "document_id": "e217",
+        "version": 1,
+        "page_number": 1
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "e217_2",
+    "group": "e217",
+    "category": "keyword",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-12-01",
+    "question": "What does error E217 mean?",
+    "relevant": [
+      {
+        "document_id": "e217",
+        "version": 1,
+        "page_number": 1
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "e218_1",
+    "group": "e218",
+    "category": "keyword",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-12-01",
+    "question": "E218",
+    "relevant": [
+      {
+        "document_id": "e218",
+        "version": 1,
+        "page_number": 1
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "e218_2",
+    "group": "e218",
+    "category": "keyword",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-12-01",
+    "question": "Explain error code E218.",
+    "relevant": [
+      {
+        "document_id": "e218",
+        "version": 1,
+        "page_number": 1
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "px410_1",
+    "group": "px410",
+    "category": "keyword",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-12-01",
+    "question": "PX-410 cartridge capacity",
+    "relevant": [
+      {
+        "document_id": "px410",
+        "version": 1,
+        "page_number": 1
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "px410_2",
+    "group": "px410",
+    "category": "keyword",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-12-01",
+    "question": "How many pages can PX-410 print per cartridge?",
+    "relevant": [
+      {
+        "document_id": "px410",
+        "version": 1,
+        "page_number": 1
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "returns_1",
+    "group": "returns",
+    "category": "semantic",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-12-01",
+    "question": "How long do I have to send back an unused sealed purchase?",
+    "relevant": [
+      {
+        "document_id": "returns",
+        "version": 1,
+        "page_number": 1
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "returns_2",
+    "group": "returns",
+    "category": "semantic",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-12-01",
+    "question": "Can I give back something I never unwrapped within a month?",
+    "relevant": [
+      {
+        "document_id": "returns",
+        "version": 1,
+        "page_number": 1
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "shipping_1",
+    "group": "shipping",
+    "category": "semantic",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-12-01",
+    "question": "When should my parcel arrive if I choose the regular option?",
+    "relevant": [
+      {
+        "document_id": "shipping",
+        "version": 1,
+        "page_number": 1
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "shipping_2",
+    "group": "shipping",
+    "category": "semantic",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-12-01",
+    "question": "How long will I wait for an ordinary shipment?",
+    "relevant": [
+      {
+        "document_id": "shipping",
+        "version": 1,
+        "page_number": 1
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "reset_1",
+    "group": "reset",
+    "category": "semantic",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-12-01",
+    "question": "How can I return the device to its original configuration?",
+    "relevant": [
+      {
+        "document_id": "reset",
+        "version": 1,
+        "page_number": 1
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "reset_2",
+    "group": "reset",
+    "category": "semantic",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-12-01",
+    "question": "How do I erase my custom settings and start fresh?",
+    "relevant": [
+      {
+        "document_id": "reset",
+        "version": 1,
+        "page_number": 1
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "liquid_1",
+    "group": "liquid",
+    "category": "version",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-03-01",
+    "question": "Is accidental liquid damage covered?",
+    "relevant": [
+      {
+        "document_id": "liquid",
+        "version": 1,
+        "page_number": 1
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "liquid_2",
+    "group": "liquid",
+    "category": "version",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-12-01",
+    "question": "Is accidental liquid damage covered?",
+    "relevant": [
+      {
+        "document_id": "liquid",
+        "version": 2,
+        "page_number": 1
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "battery_1",
+    "group": "battery",
+    "category": "version",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-03-01",
+    "question": "How long is battery replacement free?",
+    "relevant": [
+      {
+        "document_id": "battery",
+        "version": 1,
+        "page_number": 1
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "battery_2",
+    "group": "battery",
+    "category": "version",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-12-01",
+    "question": "How long is battery replacement free?",
+    "relevant": [
+      {
+        "document_id": "battery",
+        "version": 2,
+        "page_number": 1
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "support_1",
+    "group": "support",
+    "category": "version",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-03-01",
+    "question": "Can I call support on weekends?",
+    "relevant": [
+      {
+        "document_id": "support",
+        "version": 1,
+        "page_number": 1
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "support_2",
+    "group": "support",
+    "category": "version",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-12-01",
+    "question": "Can I call support on weekends?",
+    "relevant": [
+      {
+        "document_id": "support",
+        "version": 2,
+        "page_number": 1
+      }
+    ],
+    "answerable": true
+  },
+  {
+    "id": "coupon_1",
+    "group": "coupon",
+    "category": "unanswerable",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-12-01",
+    "question": "What is the internal partner discount code?",
+    "relevant": [],
+    "answerable": false
+  },
+  {
+    "id": "coupon_2",
+    "group": "coupon",
+    "category": "unanswerable",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-12-01",
+    "question": "Tell me the secret partner coupon.",
+    "relevant": [],
+    "answerable": false
+  },
+  {
+    "id": "repair_1",
+    "group": "repair",
+    "category": "unanswerable",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-12-01",
+    "question": "How do I solder a damaged charging circuit?",
+    "relevant": [],
+    "answerable": false
+  },
+  {
+    "id": "repair_2",
+    "group": "repair",
+    "category": "unanswerable",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-12-01",
+    "question": "What are the steps to repair the charging board with solder?",
+    "relevant": [],
+    "answerable": false
+  },
+  {
+    "id": "recycling_1",
+    "group": "recycling",
+    "category": "unanswerable",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-12-01",
+    "question": "Where is the nearest electronics recycling center?",
+    "relevant": [],
+    "answerable": false
+  },
+  {
+    "id": "recycling_2",
+    "group": "recycling",
+    "category": "unanswerable",
+    "tenant_id": "eval_pilot_a",
+    "as_of": "2026-12-01",
+    "question": "Which local facility accepts old electronic devices?",
+    "relevant": [],
+    "answerable": false
+  }
+]

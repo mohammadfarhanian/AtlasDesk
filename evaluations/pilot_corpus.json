@@ -1,0 +1,93 @@
+[
+  {
+    "tenant_id": "eval_pilot_a",
+    "document_id": "e217",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "text": "Error E217 indicates a disconnected fan cable."
+  },
+  {
+    "tenant_id": "eval_pilot_a",
+    "document_id": "e218",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "text": "Error E218 indicates a blocked exhaust vent."
+  },
+  {
+    "tenant_id": "eval_pilot_a",
+    "document_id": "px410",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "text": "Model PX-410 replacement cartridge capacity is 400 pages."
+  },
+  {
+    "tenant_id": "eval_pilot_a",
+    "document_id": "returns",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "text": "Unopened purchases may be returned within thirty days."
+  },
+  {
+    "tenant_id": "eval_pilot_a",
+    "document_id": "shipping",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "text": "Standard delivery usually takes five business days."
+  },
+  {
+    "tenant_id": "eval_pilot_a",
+    "document_id": "reset",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "text": "To restore factory settings, hold the power button for ten seconds."
+  },
+  {
+    "tenant_id": "eval_pilot_a",
+    "document_id": "liquid",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "text": "Accidental liquid damage is covered by the warranty."
+  },
+  {
+    "tenant_id": "eval_pilot_a",
+    "document_id": "liquid",
+    "version": 2,
+    "effective_from": "2026-06-01",
+    "text": "Accidental liquid damage is excluded from the warranty."
+  },
+  {
+    "tenant_id": "eval_pilot_a",
+    "document_id": "battery",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "text": "Battery replacement is free during the first twelve months."
+  },
+  {
+    "tenant_id": "eval_pilot_a",
+    "document_id": "battery",
+    "version": 2,
+    "effective_from": "2026-06-01",
+    "text": "Battery replacement is free during the first six months."
+  },
+  {
+    "tenant_id": "eval_pilot_a",
+    "document_id": "support",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "text": "Telephone support is available on weekends."
+  },
+  {
+    "tenant_id": "eval_pilot_a",
+    "document_id": "support",
+    "version": 2,
+    "effective_from": "2026-06-01",
+    "text": "Telephone support is available on weekdays only."
+  },
+  {
+    "tenant_id": "eval_pilot_b",
+    "document_id": "private_coupon",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "text": "The internal partner discount code is VIOLET-77."
+  }
+]

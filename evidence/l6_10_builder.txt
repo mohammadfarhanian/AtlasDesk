@@ -1,0 +1,4 @@
+Command: PYTHONPATH=src pytest -q -rs
+Result: 116 passed, 9 skipped in 0.46s
+Skipped: 7 database tests (no ATLASDESK_TEST_DSN), 2 BM25 tests (rank_bm25 missing).
+All four new paired evaluation tests passed. No live Ollama/Postgres evaluation executed in builder.

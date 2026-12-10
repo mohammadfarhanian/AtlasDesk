@@ -1,0 +1,15 @@
+Python 3.13.5
+..............s......................................................... [ 47%]
+......................ssss...................ssss....................... [ 94%]
+........                                                                 [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_advanced.py:92: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_hybrid.py:53: could not import 'rank_bm25': No module named 'rank_bm25'
+SKIPPED [1] tests/test_hybrid.py:63: could not import 'rank_bm25': No module named 'rank_bm25'
+SKIPPED [1] tests/test_hybrid.py:71: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_hybrid.py:103: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:86: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:102: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:117: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:131: Set ATLASDESK_TEST_DSN for real database tests
+143 passed, 9 skipped in 0.34s

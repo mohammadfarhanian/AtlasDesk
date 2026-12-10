@@ -1,0 +1,28 @@
+L8.4 builder evidence
+Command: PYTHONPATH=src pytest -q -rs
+..............s......................................................... [ 33%]
+.....................................ssss...................ssss........ [ 67%]
+.ss.................................................................     [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_advanced.py:92: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_hybrid.py:53: could not import 'rank_bm25': No module named 'rank_bm25'
+SKIPPED [1] tests/test_hybrid.py:63: could not import 'rank_bm25': No module named 'rank_bm25'
+SKIPPED [1] tests/test_hybrid.py:71: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_hybrid.py:103: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:86: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:102: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:117: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:131: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_security.py:71: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_security.py:94: Set ATLASDESK_TEST_DSN for real database tests
+201 passed, 11 skipped in 0.44s
+
+Command: PYTHONPATH=src python scripts/escalation_demo.py
+Handoff proposed: How can I repair a damaged charging circuit?
+Before confirmation: 0 tickets
+Same tenant, other customer: Handoff not found
+Other tenant: Handoff not found
+Unconfirmed: blocked
+Confirmed: T-ayOos-0RDFCWx-6dkm0qp04Y open
+Duplicate confirmation: same ticket; total 1
+Synthetic escalation checks passed.

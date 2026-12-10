@@ -1,0 +1,24 @@
+Builder: reconstructed L1.3–L11.3 plus L11.4 patch; Python 3.13.5. No PostgreSQL or cached MiniLM here.
+..............s......................................................... [ 20%]
+........................................................................ [ 41%]
+..............................ssss.....................ss............... [ 62%]
+...ssss.....................ss................ss........................ [ 82%]
+...........................................................              [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_advanced.py:92: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_hybrid.py:53: could not import 'rank_bm25': No module named 'rank_bm25'
+SKIPPED [1] tests/test_hybrid.py:63: could not import 'rank_bm25': No module named 'rank_bm25'
+SKIPPED [1] tests/test_hybrid.py:71: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_hybrid.py:103: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_ingestion.py:125: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_ingestion.py:139: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:86: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:102: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:117: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:131: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_release_boundary.py:151: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_release_boundary.py:163: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_security.py:71: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_security.py:94: Set ATLASDESK_TEST_DSN for real database tests
+332 passed, 15 skipped in 2.03s
+Historical checksum verification: 30 entries OK. Compileall passed.

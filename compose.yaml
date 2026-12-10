@@ -1,0 +1,19 @@
+# Local-only disposable PostgreSQL; distinct from atlasdesk-pg-dev.
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.7-pg16-trixie
+    environment:
+      POSTGRES_DB: atlasdesk
+      POSTGRES_USER: atlasdesk
+      POSTGRES_PASSWORD: learning_only
+    ports:
+      - "127.0.0.1:55433:5432"
+    volumes:
+      - atlasdesk_release_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U atlasdesk -d atlasdesk"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+volumes:
+  atlasdesk_release_pg:

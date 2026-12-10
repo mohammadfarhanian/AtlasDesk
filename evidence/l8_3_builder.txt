@@ -1,0 +1,31 @@
+L8.3 builder
+Python 3.13.5
+Command: PYTHONPATH=src python -m pytest -q -rs
+..............s......................................................... [ 36%]
+......................ssss...................ssss.........ss............ [ 73%]
+.....................................................                    [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_advanced.py:92: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_hybrid.py:53: could not import 'rank_bm25': No module named 'rank_bm25'
+SKIPPED [1] tests/test_hybrid.py:63: could not import 'rank_bm25': No module named 'rank_bm25'
+SKIPPED [1] tests/test_hybrid.py:71: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_hybrid.py:103: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:86: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:102: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:117: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:131: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_security.py:71: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_security.py:94: Set ATLASDESK_TEST_DSN for real database tests
+186 passed, 11 skipped in 0.61s
+
+Command: PYTHONPATH=src python scripts/order_demo.py
+Alice own: Order #1042 is shipped.
+Bob own: Order #1043 is processing.
+Carol own: Order #1044 is delivered.
+Alice same-tenant foreign: Order not found.
+Alice cross-tenant foreign: Order not found.
+Alice nonexistent: Order not found.
+Unauthenticated: Authentication required
+Deterministic access checks passed.
+
+Live Ollama not run.

@@ -1,0 +1,67 @@
+L11.3 builder: actual test output
+Python 3.13.5
+..............s......................................................... [ 22%]
+........................................................................ [ 44%]
+..............................ssss...................ssss............... [ 66%]
+......ss................ss.............................................. [ 88%]
+.....................................                                    [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_advanced.py:92: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_hybrid.py:53: could not import 'rank_bm25': No module named 'rank_bm25'
+SKIPPED [1] tests/test_hybrid.py:63: could not import 'rank_bm25': No module named 'rank_bm25'
+SKIPPED [1] tests/test_hybrid.py:71: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_hybrid.py:103: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:86: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:102: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:117: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:131: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_release_boundary.py:151: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_release_boundary.py:163: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_security.py:71: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_security.py:94: Set ATLASDESK_TEST_DSN for real database tests
+312 passed, 13 skipped in 2.01s
+
+scripts/benchmark.py: OK
+scripts/benchmark_answers.py: OK
+scripts/evaluate_answers.py: OK
+src/atlasdesk/__init__.py: OK
+src/atlasdesk/advanced.py: OK
+src/atlasdesk/answer.py: OK
+src/atlasdesk/api.py: OK
+src/atlasdesk/api_demo.py: OK
+src/atlasdesk/chat.py: OK
+src/atlasdesk/context.py: OK
+src/atlasdesk/dense.py: OK
+src/atlasdesk/documents.py: OK
+src/atlasdesk/escalation.py: OK
+src/atlasdesk/evaluation.py: OK
+src/atlasdesk/hybrid.py: OK
+src/atlasdesk/ollama.py: OK
+src/atlasdesk/order_tool.py: OK
+src/atlasdesk/postgres.py: OK
+src/atlasdesk/security.py: OK
+src/atlasdesk/support.py: OK
+src/atlasdesk/ui_client.py: OK
+src/atlasdesk/verification.py: OK
+evaluations/benchmark_v1/manifest.json: OK
+evaluations/benchmark_v1/corpus.json: OK
+evaluations/benchmark_v1/questions.json: OK
+evidence/benchmark_v1/dev_retrieval_results.json: OK
+evidence/benchmark_v1/dev_answers_dense.json: OK
+evidence/benchmark_v1/dev_verifier_replay.json: OK
+evidence/benchmark_v1/reserved_answers_hybrid_rerank.json: OK
+evidence/benchmark_v1/reserved_assistant_review.json: OK
+30 historical benchmark entries verified.
+
+OFFLINE scripted components (not model evaluation)
+rag | answered | Accidental liquid damage is excluded from the warranty.
+order | answered | Order #1042 is shipped.
+order | answered | Order #1042 is shipped.
+order | abstained | Order not found.
+rag | abstained | The available evidence is insufficient to answer this question reliably. Would you like to create a support ticket?
+Before confirmation: 0 tickets
+Explicitly confirmed: 1 ticket
+Foreign session: blocked
+Foreign session: blocked
+Stored recent turns: 6
+Integrated chat smoke checks passed.

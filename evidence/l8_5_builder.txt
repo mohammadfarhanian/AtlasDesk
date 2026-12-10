@@ -1,0 +1,37 @@
+L8.5 builder verification
+Python: Python 3.13.5
+
+PYTHONPATH=src pytest -q -rs
+..............s......................................................... [ 29%]
+..................................................................ssss.. [ 59%]
+.................ssss.........ss........................................ [ 89%]
+.........................                                                [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_advanced.py:92: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_hybrid.py:53: could not import 'rank_bm25': No module named 'rank_bm25'
+SKIPPED [1] tests/test_hybrid.py:63: could not import 'rank_bm25': No module named 'rank_bm25'
+SKIPPED [1] tests/test_hybrid.py:71: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_hybrid.py:103: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:86: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:102: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:117: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:131: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_security.py:71: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_security.py:94: Set ATLASDESK_TEST_DSN for real database tests
+230 passed, 11 skipped in 0.57s
+
+PYTHONPATH=src python scripts/chat_demo.py
+OFFLINE scripted components (not model evaluation)
+rag | answered | Accidental liquid damage is excluded from the warranty.
+order | answered | Order #1042 is shipped.
+order | answered | Order #1042 is shipped.
+order | abstained | Order not found.
+rag | abstained | The available evidence is insufficient to answer this question reliably. Would you like to create a support ticket?
+Before confirmation: 0 tickets
+Explicitly confirmed: 1 ticket
+Foreign session: blocked
+Foreign session: blocked
+Stored recent turns: 6
+Integrated chat smoke checks passed.
+
+No live Ollama or PostgreSQL checks executed in builder.

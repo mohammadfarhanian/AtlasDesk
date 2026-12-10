@@ -1,0 +1,566 @@
+[
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "warranty_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Kestrel-100",
+    "pages": [
+      "Northstar Kestrel-100 product reference. Manufacturing defect coverage: 12 months. This specification applies to Northstar Kestrel-100 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "warranty_a",
+    "version": 2,
+    "effective_from": "2026-06-01",
+    "sku": "Northstar Kestrel-100",
+    "pages": [
+      "Northstar Kestrel-100 product reference. Manufacturing defect coverage: 24 months. This specification applies to Northstar Kestrel-100 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "warranty_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Kestrel-100",
+    "pages": [
+      "Northstar Kestrel-100 product reference. Accidental liquid damage coverage: excluded. This specification applies to Northstar Kestrel-100 only.",
+      "Northstar Kestrel-100 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "warranty_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Kestrel-700",
+    "pages": [
+      "Southpoint Kestrel-700 product reference. Manufacturing defect coverage: 9 months. This specification applies to Southpoint Kestrel-700 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "warranty_a",
+    "version": 2,
+    "effective_from": "2026-06-01",
+    "sku": "Southpoint Kestrel-700",
+    "pages": [
+      "Southpoint Kestrel-700 product reference. Manufacturing defect coverage: 18 months. This specification applies to Southpoint Kestrel-700 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "warranty_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Kestrel-700",
+    "pages": [
+      "Southpoint Kestrel-700 product reference. Accidental liquid damage coverage: excluded. This specification applies to Southpoint Kestrel-700 only.",
+      "Southpoint Kestrel-700 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "returns_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Oriole-101",
+    "pages": [
+      "Northstar Oriole-101 product reference. Unopened return window: 14 days. This specification applies to Northstar Oriole-101 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "returns_a",
+    "version": 2,
+    "effective_from": "2026-06-01",
+    "sku": "Northstar Oriole-101",
+    "pages": [
+      "Northstar Oriole-101 product reference. Unopened return window: 30 days. This specification applies to Northstar Oriole-101 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "returns_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Oriole-101",
+    "pages": [
+      "Northstar Oriole-101 product reference. Return shipping fee: customer pays. This specification applies to Northstar Oriole-101 only.",
+      "Northstar Oriole-101 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "returns_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Oriole-701",
+    "pages": [
+      "Southpoint Oriole-701 product reference. Unopened return window: 10 days. This specification applies to Southpoint Oriole-701 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "returns_a",
+    "version": 2,
+    "effective_from": "2026-06-01",
+    "sku": "Southpoint Oriole-701",
+    "pages": [
+      "Southpoint Oriole-701 product reference. Unopened return window: 21 days. This specification applies to Southpoint Oriole-701 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "returns_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Oriole-701",
+    "pages": [
+      "Southpoint Oriole-701 product reference. Return shipping fee: seller pays. This specification applies to Southpoint Oriole-701 only.",
+      "Southpoint Oriole-701 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "shipping_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Heron-102",
+    "pages": [
+      "Northstar Heron-102 product reference. Standard delivery estimate: 8 business days. This specification applies to Northstar Heron-102 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "shipping_a",
+    "version": 2,
+    "effective_from": "2026-06-01",
+    "sku": "Northstar Heron-102",
+    "pages": [
+      "Northstar Heron-102 product reference. Standard delivery estimate: 5 business days. This specification applies to Northstar Heron-102 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "shipping_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Heron-102",
+    "pages": [
+      "Northstar Heron-102 product reference. Express delivery estimate: 2 business days. This specification applies to Northstar Heron-102 only.",
+      "Northstar Heron-102 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "shipping_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Heron-702",
+    "pages": [
+      "Southpoint Heron-702 product reference. Standard delivery estimate: 10 business days. This specification applies to Southpoint Heron-702 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "shipping_a",
+    "version": 2,
+    "effective_from": "2026-06-01",
+    "sku": "Southpoint Heron-702",
+    "pages": [
+      "Southpoint Heron-702 product reference. Standard delivery estimate: 7 business days. This specification applies to Southpoint Heron-702 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "shipping_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Heron-702",
+    "pages": [
+      "Southpoint Heron-702 product reference. Express delivery estimate: 3 business days. This specification applies to Southpoint Heron-702 only.",
+      "Southpoint Heron-702 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "battery_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Merlin-103",
+    "pages": [
+      "Northstar Merlin-103 product reference. Rated battery runtime: 8 hours. This specification applies to Northstar Merlin-103 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "battery_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Merlin-103",
+    "pages": [
+      "Northstar Merlin-103 product reference. Full recharge time: 120 minutes. This specification applies to Northstar Merlin-103 only.",
+      "Northstar Merlin-103 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "battery_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Merlin-703",
+    "pages": [
+      "Southpoint Merlin-703 product reference. Rated battery runtime: 6 hours. This specification applies to Southpoint Merlin-703 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "battery_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Merlin-703",
+    "pages": [
+      "Southpoint Merlin-703 product reference. Full recharge time: 180 minutes. This specification applies to Southpoint Merlin-703 only.",
+      "Southpoint Merlin-703 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "network_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Plover-104",
+    "pages": [
+      "Northstar Plover-104 product reference. Supported wi-fi band: 5 GHz. This specification applies to Northstar Plover-104 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "network_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Plover-104",
+    "pages": [
+      "Northstar Plover-104 product reference. Ethernet port speed: 1000 Mbps. This specification applies to Northstar Plover-104 only.",
+      "Northstar Plover-104 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "network_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Plover-704",
+    "pages": [
+      "Southpoint Plover-704 product reference. Supported wi-fi band: 2.4 GHz. This specification applies to Southpoint Plover-704 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "network_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Plover-704",
+    "pages": [
+      "Southpoint Plover-704 product reference. Ethernet port speed: 100 Mbps. This specification applies to Southpoint Plover-704 only.",
+      "Southpoint Plover-704 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "filter_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Tern-105",
+    "pages": [
+      "Northstar Tern-105 product reference. Filter replacement interval: 90 days. This specification applies to Northstar Tern-105 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "filter_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Tern-105",
+    "pages": [
+      "Northstar Tern-105 product reference. Compatible filter model: FX-217. This specification applies to Northstar Tern-105 only.",
+      "Northstar Tern-105 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "filter_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Tern-705",
+    "pages": [
+      "Southpoint Tern-705 product reference. Filter replacement interval: 60 days. This specification applies to Southpoint Tern-705 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "filter_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Tern-705",
+    "pages": [
+      "Southpoint Tern-705 product reference. Compatible filter model: FX-218. This specification applies to Southpoint Tern-705 only.",
+      "Southpoint Tern-705 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "display_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Swift-106",
+    "pages": [
+      "Northstar Swift-106 product reference. Native resolution: 1920 x 1080. This specification applies to Northstar Swift-106 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "display_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Swift-106",
+    "pages": [
+      "Northstar Swift-106 product reference. Maximum refresh rate: 60 Hz. This specification applies to Northstar Swift-106 only.",
+      "Northstar Swift-106 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "display_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Swift-706",
+    "pages": [
+      "Southpoint Swift-706 product reference. Native resolution: 2560 x 1440. This specification applies to Southpoint Swift-706 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "display_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Swift-706",
+    "pages": [
+      "Southpoint Swift-706 product reference. Maximum refresh rate: 75 Hz. This specification applies to Southpoint Swift-706 only.",
+      "Southpoint Swift-706 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "storage_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Finch-107",
+    "pages": [
+      "Northstar Finch-107 product reference. Internal storage capacity: 256 GB. This specification applies to Northstar Finch-107 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "storage_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Finch-107",
+    "pages": [
+      "Northstar Finch-107 product reference. Maximum supported external card capacity: 128 GB. This specification applies to Northstar Finch-107 only.",
+      "Northstar Finch-107 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "storage_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Finch-707",
+    "pages": [
+      "Southpoint Finch-707 product reference. Internal storage capacity: 512 GB. This specification applies to Southpoint Finch-707 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "storage_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Finch-707",
+    "pages": [
+      "Southpoint Finch-707 product reference. Maximum supported external card capacity: 256 GB. This specification applies to Southpoint Finch-707 only.",
+      "Southpoint Finch-707 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "printer_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Lark-108",
+    "pages": [
+      "Northstar Lark-108 product reference. Black cartridge yield: 400 pages. This specification applies to Northstar Lark-108 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "printer_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Lark-108",
+    "pages": [
+      "Northstar Lark-108 product reference. Compatible black cartridge: BK-410. This specification applies to Northstar Lark-108 only.",
+      "Northstar Lark-108 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "printer_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Lark-708",
+    "pages": [
+      "Southpoint Lark-708 product reference. Black cartridge yield: 550 pages. This specification applies to Southpoint Lark-708 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "printer_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Lark-708",
+    "pages": [
+      "Southpoint Lark-708 product reference. Compatible black cartridge: BK-411. This specification applies to Southpoint Lark-708 only.",
+      "Southpoint Lark-708 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "sensor_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Wren-109",
+    "pages": [
+      "Northstar Wren-109 product reference. Error e217 meaning: disconnected fan cable. This specification applies to Northstar Wren-109 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "sensor_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Wren-109",
+    "pages": [
+      "Northstar Wren-109 product reference. Error e218 meaning: blocked exhaust vent. This specification applies to Northstar Wren-109 only.",
+      "Northstar Wren-109 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "sensor_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Wren-709",
+    "pages": [
+      "Southpoint Wren-709 product reference. Error e217 meaning: blocked exhaust vent. This specification applies to Southpoint Wren-709 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "sensor_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Wren-709",
+    "pages": [
+      "Southpoint Wren-709 product reference. Error e218 meaning: disconnected fan cable. This specification applies to Southpoint Wren-709 only.",
+      "Southpoint Wren-709 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "audio_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Robin-110",
+    "pages": [
+      "Northstar Robin-110 product reference. Maximum output power: 20 W. This specification applies to Northstar Robin-110 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "audio_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Robin-110",
+    "pages": [
+      "Northstar Robin-110 product reference. Bluetooth version: 5.2. This specification applies to Northstar Robin-110 only.",
+      "Northstar Robin-110 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "audio_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Robin-710",
+    "pages": [
+      "Southpoint Robin-710 product reference. Maximum output power: 30 W. This specification applies to Southpoint Robin-710 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "audio_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Robin-710",
+    "pages": [
+      "Southpoint Robin-710 product reference. Bluetooth version: 5.3. This specification applies to Southpoint Robin-710 only.",
+      "Southpoint Robin-710 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "support_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Sparrow-111",
+    "pages": [
+      "Northstar Sparrow-111 product reference. Telephone support availability: weekdays only. This specification applies to Northstar Sparrow-111 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_a",
+    "document_id": "support_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Northstar Sparrow-111",
+    "pages": [
+      "Northstar Sparrow-111 product reference. Email response target: 48 hours. This specification applies to Northstar Sparrow-111 only.",
+      "Northstar Sparrow-111 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "support_a",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Sparrow-711",
+    "pages": [
+      "Southpoint Sparrow-711 product reference. Telephone support availability: weekends only. This specification applies to Southpoint Sparrow-711 only."
+    ]
+  },
+  {
+    "tenant_id": "bench_v1_b",
+    "document_id": "support_b",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "sku": "Southpoint Sparrow-711",
+    "pages": [
+      "Southpoint Sparrow-711 product reference. Email response target: 24 hours. This specification applies to Southpoint Sparrow-711 only.",
+      "Southpoint Sparrow-711 reference notes. Keep the product identifier when contacting the support team. This page does not specify prices or inventory."
+    ]
+  }
+]

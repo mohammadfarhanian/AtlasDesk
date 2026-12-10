@@ -1,0 +1,22 @@
+Builder environment: Python 3.13.5; NumPy 2.3.5; pytest 9.0.2; pypdf 5.9.0; reportlab 4.4.9.
+RED: python -m pytest tests/test_dense.py -q
+
+==================================== ERRORS ====================================
+_____________________ ERROR collecting tests/test_dense.py _____________________
+ImportError while importing test module '/tmp/atlas_l23/atlasdesk/tests/test_dense.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_dense.py:7: in <module>
+    from atlasdesk.dense import DenseIndex, ModelSpec, MiniLMEmbedder
+E   ModuleNotFoundError: No module named 'atlasdesk.dense'
+=========================== short test summary info ============================
+ERROR tests/test_dense.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.12s
+GREEN: python -m pytest -q
+.......................                                                  [100%]
+23 passed in 0.20s
+No real MiniLM integration run, uv lock resolution, or CI performed in builder environment.

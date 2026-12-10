@@ -1,0 +1,6 @@
+Builder command: python -m pytest -q
+............................ssss                                         [100%]
+28 passed, 4 skipped in 0.17s
+Python 3.13.5; NumPy 2.3.5; pytest 9.0.2; pypdf 5.9.0; reportlab 4.4.9
+python -m compileall -q src scripts tests: exit 0
+No Docker/PostgreSQL or psycopg/pgvector packages available in builder; integration tests skipped, not verified.

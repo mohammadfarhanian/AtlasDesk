@@ -1,0 +1,22 @@
+L10.2 builder: no database or local model dependencies available.
+54 revisions; 48 families; 78 chunks; 192 questions
+Split: {'dev': 96, 'reserved': 96}
+Categories: {'keyword': 48, 'historical': 6, 'semantic': 42, 'multi_document': 24, 'unanswerable': 24, 'cross_tenant': 24, 'injection': 12, 'ambiguous': 12}
+Independent human review: 0 cases. Generated labels only.
+..............s......................................................... [ 25%]
+........................................................................ [ 50%]
+.......................ssss...................ssss.........ss........... [ 75%]
+........................................................................ [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_advanced.py:92: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_hybrid.py:53: could not import 'rank_bm25': No module named 'rank_bm25'
+SKIPPED [1] tests/test_hybrid.py:63: could not import 'rank_bm25': No module named 'rank_bm25'
+SKIPPED [1] tests/test_hybrid.py:71: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_hybrid.py:103: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:86: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:102: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:117: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_postgres.py:131: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_security.py:71: Set ATLASDESK_TEST_DSN for real database tests
+SKIPPED [1] tests/test_security.py:94: Set ATLASDESK_TEST_DSN for real database tests
+277 passed, 11 skipped in 1.85s

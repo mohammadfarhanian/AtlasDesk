@@ -1,0 +1,24 @@
+{
+  "protocol": "pilot-v1; reserved split not final holdout",
+  "seed": 42,
+  "dev_groups": [
+    "coupon",
+    "e218",
+    "liquid",
+    "px410",
+    "repair",
+    "reset",
+    "shipping",
+    "support"
+  ],
+  "reserved_groups": [
+    "battery",
+    "e217",
+    "recycling",
+    "returns"
+  ],
+  "sha256": {
+    "pilot_corpus.json": "8094488d646de85a828b3a11696a3e6f103bedb1f7bb714f249d9efe7f161837",
+    "pilot_questions.json": "939ceded3378d2bf9bed56be8907c1dcaba1fe02e5fc4304ec3ddf432b291b31"
+  }
+}

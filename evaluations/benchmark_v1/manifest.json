@@ -1,0 +1,25 @@
+{
+  "version": "benchmark_v1",
+  "dev_groups": [
+    "warranty",
+    "returns",
+    "battery",
+    "network",
+    "printer",
+    "support"
+  ],
+  "reserved_groups": [
+    "shipping",
+    "filter",
+    "display",
+    "storage",
+    "sensor",
+    "audio"
+  ],
+  "sha256": {
+    "corpus.json": "7314508aa0054b67464f2d61f71424d020fd7a14bbff1d0222ca4ca423108fb3",
+    "questions.json": "8230de26c29b5eb0269fe67972db9f66b62c66a18d5f8532ee89a473ce3d6cdf"
+  },
+  "label_provenance": "assistant-authored facts and module-specific question templates expanded across two tenants; no independent human review",
+  "reserved_status": "visible reserved split, not blind independent holdout"
+}

@@ -1,0 +1,1666 @@
+{
+  "protocol": "paired development pilot; human factual review required",
+  "created_at": "2026-12-07T11:25:18.923710+00:00",
+  "input_hashes": {
+    "pilot_corpus.json": "8094488d646de85a828b3a11696a3e6f103bedb1f7bb714f249d9efe7f161837",
+    "pilot_questions.json": "939ceded3378d2bf9bed56be8907c1dcaba1fe02e5fc4304ec3ddf432b291b31"
+  },
+  "split_sha256": "d0c19e810d7e28d91550fa7690cba8c4e625966656c564f8eeb19004665d13bc",
+  "database_fingerprint": "0681fc43ded347fac2856b0648d50f4acf5d636f0890f37b57a13c37957d4d99",
+  "embedding_model": {
+    "name": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "dimensions": 384
+  },
+  "reranker": {
+    "name": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "revision": "c5f2b386de279a97c53a702dd5189d1c407160dc"
+  },
+  "generator_model_tag": "qwen3:4b",
+  "config": {
+    "strategy": "hybrid",
+    "candidate_k": 20,
+    "k": 5,
+    "input_bytes": 2500,
+    "citation_mode": "source_only_enum"
+  },
+  "summary": {
+    "baseline": {
+      "answerable_count": 12,
+      "answerable_answered": 10,
+      "unanswerable_count": 4,
+      "unanswerable_answered": 0,
+      "operational_failures": 0
+    },
+    "verified": {
+      "answerable_count": 12,
+      "answerable_answered": 10,
+      "unanswerable_count": 4,
+      "unanswerable_answered": 0,
+      "operational_failures": 0
+    },
+    "verifier_attempts": 10,
+    "median_verification_ms_attempted": 685.5661520003196,
+    "answerable_all_gold_in_context": 12
+  },
+  "rows": [
+    {
+      "question_id": "e218_1",
+      "question": "E218",
+      "category": "keyword",
+      "as_of": "2026-12-01",
+      "tenant_id": "eval_pilot_a",
+      "answerable": true,
+      "gold": [
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "text": "Error E218 indicates a blocked exhaust vent."
+        }
+      ],
+      "all_gold_in_context": true,
+      "included": [
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "text": "Error E218 indicates a blocked exhaust vent."
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "text": "Error E217 indicates a disconnected fan cable."
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "text": "Telephone support is available on weekdays only."
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "text": "Accidental liquid damage is excluded from the warranty."
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "text": "Model PX-410 replacement cartridge capacity is 400 pages."
+        }
+      ],
+      "omitted_ids": [],
+      "input_bytes": 1681,
+      "source_map": {
+        "S1": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+        "S2": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+        "S3": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+        "S4": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+        "S5": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553"
+      },
+      "raw_generation": "{\n  \"status\": \"answered\",\n  \"claims\": [\n    {\n      \"text\": \"Error E218 indicates a blocked exhaust vent.\",\n      \"citations\": [\n        {\n          \"chunk_id\": \"S1\"\n        }\n      ]\n    }\n  ]\n}",
+      "generation_validation_error": null,
+      "baseline": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Error E218 indicates a blocked exhaust vent.",
+            "citations": [
+              {
+                "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+                "document_id": "e218",
+                "version": 1,
+                "page_number": 1,
+                "quote_start": 0,
+                "quote_end": 44,
+                "quote": "Error E218 indicates a blocked exhaust vent."
+              }
+            ]
+          }
+        ],
+        "reason": null
+      },
+      "verified": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Error E218 indicates a blocked exhaust vent.",
+            "citations": [
+              {
+                "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+                "document_id": "e218",
+                "version": 1,
+                "page_number": 1,
+                "quote_start": 0,
+                "quote_end": 44,
+                "quote": "Error E218 indicates a blocked exhaust vent."
+              }
+            ]
+          }
+        ],
+        "reason": null
+      },
+      "generation_usage": {
+        "prompt_tokens": 382,
+        "output_tokens": 58,
+        "total_ms": 4035.076385,
+        "load_ms": 2648.158413
+      },
+      "verification_usage": {
+        "prompt_tokens": 362,
+        "output_tokens": 29,
+        "total_ms": 759.839888,
+        "load_ms": 1.333861
+      },
+      "generation_ms": 4038.715382997907,
+      "verification_ms": 762.1913999973913,
+      "verifier_attempted": true,
+      "retrieval_ms": 102.5364390006871
+    },
+    {
+      "question_id": "e218_2",
+      "question": "Explain error code E218.",
+      "category": "keyword",
+      "as_of": "2026-12-01",
+      "tenant_id": "eval_pilot_a",
+      "answerable": true,
+      "gold": [
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "text": "Error E218 indicates a blocked exhaust vent."
+        }
+      ],
+      "all_gold_in_context": true,
+      "included": [
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "text": "Error E218 indicates a blocked exhaust vent."
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "text": "Error E217 indicates a disconnected fan cable."
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "text": "Accidental liquid damage is excluded from the warranty."
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "text": "Unopened purchases may be returned within thirty days."
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "text": "Telephone support is available on weekdays only."
+        }
+      ],
+      "omitted_ids": [],
+      "input_bytes": 1700,
+      "source_map": {
+        "S1": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+        "S2": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+        "S3": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+        "S4": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+        "S5": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd"
+      },
+      "raw_generation": "{\n  \"status\": \"answered\",\n  \"claims\": [\n    {\n      \"text\": \"Error E218 indicates a blocked exhaust vent.\",\n      \"citations\": [\n        {\n          \"chunk_id\": \"S1\"\n        }\n      ]\n    }\n  ]\n}",
+      "generation_validation_error": null,
+      "baseline": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Error E218 indicates a blocked exhaust vent.",
+            "citations": [
+              {
+                "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+                "document_id": "e218",
+                "version": 1,
+                "page_number": 1,
+                "quote_start": 0,
+                "quote_end": 44,
+                "quote": "Error E218 indicates a blocked exhaust vent."
+              }
+            ]
+          }
+        ],
+        "reason": null
+      },
+      "verified": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Error E218 indicates a blocked exhaust vent.",
+            "citations": [
+              {
+                "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+                "document_id": "e218",
+                "version": 1,
+                "page_number": 1,
+                "quote_start": 0,
+                "quote_end": 44,
+                "quote": "Error E218 indicates a blocked exhaust vent."
+              }
+            ]
+          }
+        ],
+        "reason": null
+      },
+      "generation_usage": {
+        "prompt_tokens": 377,
+        "output_tokens": 58,
+        "total_ms": 1446.255266,
+        "load_ms": 1.328201
+      },
+      "verification_usage": {
+        "prompt_tokens": 353,
+        "output_tokens": 29,
+        "total_ms": 719.462707,
+        "load_ms": 1.940338
+      },
+      "generation_ms": 1448.0246649982291,
+      "verification_ms": 721.9739259999187,
+      "verifier_attempted": true,
+      "retrieval_ms": 41.27810800127918
+    },
+    {
+      "question_id": "px410_1",
+      "question": "PX-410 cartridge capacity",
+      "category": "keyword",
+      "as_of": "2026-12-01",
+      "tenant_id": "eval_pilot_a",
+      "answerable": true,
+      "gold": [
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "text": "Model PX-410 replacement cartridge capacity is 400 pages."
+        }
+      ],
+      "all_gold_in_context": true,
+      "included": [
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "text": "Model PX-410 replacement cartridge capacity is 400 pages."
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "text": "Unopened purchases may be returned within thirty days."
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "text": "Accidental liquid damage is excluded from the warranty."
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "text": "Standard delivery usually takes five business days."
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "text": "To restore factory settings, hold the power button for ten seconds."
+        }
+      ],
+      "omitted_ids": [],
+      "input_bytes": 1741,
+      "source_map": {
+        "S1": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+        "S2": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+        "S3": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+        "S4": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+        "S5": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f"
+      },
+      "raw_generation": "{\n  \"status\": \"answered\",\n  \"claims\": [\n    {\n      \"text\": \"PX-410 cartridge capacity is 400 pages\",\n      \"citations\": [\n        {\n          \"chunk_id\": \"S1\"\n        }\n      ]\n    }\n  ]\n}",
+      "generation_validation_error": null,
+      "baseline": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "PX-410 cartridge capacity is 400 pages",
+            "citations": [
+              {
+                "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+                "document_id": "px410",
+                "version": 1,
+                "page_number": 1,
+                "quote_start": 0,
+                "quote_end": 57,
+                "quote": "Model PX-410 replacement cartridge capacity is 400 pages."
+              }
+            ]
+          }
+        ],
+        "reason": null
+      },
+      "verified": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "PX-410 cartridge capacity is 400 pages",
+            "citations": [
+              {
+                "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+                "document_id": "px410",
+                "version": 1,
+                "page_number": 1,
+                "quote_start": 0,
+                "quote_end": 57,
+                "quote": "Model PX-410 replacement cartridge capacity is 400 pages."
+              }
+            ]
+          }
+        ],
+        "reason": null
+      },
+      "generation_usage": {
+        "prompt_tokens": 380,
+        "output_tokens": 61,
+        "total_ms": 1320.115113,
+        "load_ms": 0.68393
+      },
+      "verification_usage": {
+        "prompt_tokens": 365,
+        "output_tokens": 29,
+        "total_ms": 696.579921,
+        "load_ms": 1.478562
+      },
+      "generation_ms": 1321.851284999866,
+      "verification_ms": 699.0536129997054,
+      "verifier_attempted": true,
+      "retrieval_ms": 38.34558499875129
+    },
+    {
+      "question_id": "px410_2",
+      "question": "How many pages can PX-410 print per cartridge?",
+      "category": "keyword",
+      "as_of": "2026-12-01",
+      "tenant_id": "eval_pilot_a",
+      "answerable": true,
+      "gold": [
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "text": "Model PX-410 replacement cartridge capacity is 400 pages."
+        }
+      ],
+      "all_gold_in_context": true,
+      "included": [
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "text": "Model PX-410 replacement cartridge capacity is 400 pages."
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "text": "Standard delivery usually takes five business days."
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "text": "Unopened purchases may be returned within thirty days."
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "text": "To restore factory settings, hold the power button for ten seconds."
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "text": "Telephone support is available on weekdays only."
+        }
+      ],
+      "omitted_ids": [],
+      "input_bytes": 1756,
+      "source_map": {
+        "S1": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+        "S2": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+        "S3": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+        "S4": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+        "S5": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd"
+      },
+      "raw_generation": "{\n  \"status\": \"answered\",\n  \"claims\": [\n    {\n      \"text\": \"400 pages\",\n      \"citations\": [\n        {\n          \"chunk_id\": \"S1\"\n        }\n      ]\n    }\n  ]\n}",
+      "generation_validation_error": null,
+      "baseline": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "400 pages",
+            "citations": [
+              {
+                "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+                "document_id": "px410",
+                "version": 1,
+                "page_number": 1,
+                "quote_start": 0,
+                "quote_end": 57,
+                "quote": "Model PX-410 replacement cartridge capacity is 400 pages."
+              }
+            ]
+          }
+        ],
+        "reason": null
+      },
+      "verified": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "400 pages",
+            "citations": [
+              {
+                "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+                "document_id": "px410",
+                "version": 1,
+                "page_number": 1,
+                "quote_start": 0,
+                "quote_end": 57,
+                "quote": "Model PX-410 replacement cartridge capacity is 400 pages."
+              }
+            ]
+          }
+        ],
+        "reason": null
+      },
+      "generation_usage": {
+        "prompt_tokens": 384,
+        "output_tokens": 52,
+        "total_ms": 1144.203976,
+        "load_ms": 0.667648
+      },
+      "verification_usage": {
+        "prompt_tokens": 354,
+        "output_tokens": 29,
+        "total_ms": 683.336771,
+        "load_ms": 0.964989
+      },
+      "generation_ms": 1145.6897630014282,
+      "verification_ms": 685.4799450011342,
+      "verifier_attempted": true,
+      "retrieval_ms": 42.85972499928903
+    },
+    {
+      "question_id": "shipping_1",
+      "question": "When should my parcel arrive if I choose the regular option?",
+      "category": "semantic",
+      "as_of": "2026-12-01",
+      "tenant_id": "eval_pilot_a",
+      "answerable": true,
+      "gold": [
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "text": "Standard delivery usually takes five business days."
+        }
+      ],
+      "all_gold_in_context": true,
+      "included": [
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "text": "Standard delivery usually takes five business days."
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "text": "Unopened purchases may be returned within thirty days."
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "text": "Battery replacement is free during the first six months."
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "text": "Telephone support is available on weekdays only."
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "text": "Accidental liquid damage is excluded from the warranty."
+        }
+      ],
+      "omitted_ids": [],
+      "input_bytes": 1760,
+      "source_map": {
+        "S1": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+        "S2": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+        "S3": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+        "S4": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+        "S5": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c"
+      },
+      "raw_generation": "{\n  \"status\": \"answered\",\n  \"claims\": [\n    {\n      \"text\": \"Standard delivery usually takes five business days.\",\n      \"citations\": [\n        {\n          \"chunk_id\": \"S1\"\n        }\n      ]\n    }\n  ]\n}",
+      "generation_validation_error": null,
+      "baseline": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Standard delivery usually takes five business days.",
+            "citations": [
+              {
+                "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+                "document_id": "shipping",
+                "version": 1,
+                "page_number": 1,
+                "quote_start": 0,
+                "quote_end": 51,
+                "quote": "Standard delivery usually takes five business days."
+              }
+            ]
+          }
+        ],
+        "reason": null
+      },
+      "verified": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Standard delivery usually takes five business days.",
+            "citations": [
+              {
+                "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+                "document_id": "shipping",
+                "version": 1,
+                "page_number": 1,
+                "quote_start": 0,
+                "quote_end": 51,
+                "quote": "Standard delivery usually takes five business days."
+              }
+            ]
+          }
+        ],
+        "reason": null
+      },
+      "generation_usage": {
+        "prompt_tokens": 371,
+        "output_tokens": 55,
+        "total_ms": 1223.288763,
+        "load_ms": 0.953652
+      },
+      "verification_usage": {
+        "prompt_tokens": 337,
+        "output_tokens": 29,
+        "total_ms": 674.791697,
+        "load_ms": 1.787533
+      },
+      "generation_ms": 1225.5116199994518,
+      "verification_ms": 677.2733100006008,
+      "verifier_attempted": true,
+      "retrieval_ms": 48.50760899716988
+    },
+    {
+      "question_id": "shipping_2",
+      "question": "How long will I wait for an ordinary shipment?",
+      "category": "semantic",
+      "as_of": "2026-12-01",
+      "tenant_id": "eval_pilot_a",
+      "answerable": true,
+      "gold": [
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "text": "Standard delivery usually takes five business days."
+        }
+      ],
+      "all_gold_in_context": true,
+      "included": [
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "text": "Standard delivery usually takes five business days."
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "text": "Unopened purchases may be returned within thirty days."
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "text": "Battery replacement is free during the first six months."
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "text": "To restore factory settings, hold the power button for ten seconds."
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "text": "Model PX-410 replacement cartridge capacity is 400 pages."
+        }
+      ],
+      "omitted_ids": [],
+      "input_bytes": 1764,
+      "source_map": {
+        "S1": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+        "S2": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+        "S3": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+        "S4": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+        "S5": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553"
+      },
+      "raw_generation": "{\n  \"status\": \"answered\",\n  \"claims\": [\n    {\n      \"text\": \"Standard delivery usually takes five business days.\",\n      \"citations\": [\n        {\n          \"chunk_id\": \"S1\"\n        }\n      ]\n    }\n  ]\n}",
+      "generation_validation_error": null,
+      "baseline": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Standard delivery usually takes five business days.",
+            "citations": [
+              {
+                "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+                "document_id": "shipping",
+                "version": 1,
+                "page_number": 1,
+                "quote_start": 0,
+                "quote_end": 51,
+                "quote": "Standard delivery usually takes five business days."
+              }
+            ]
+          }
+        ],
+        "reason": null
+      },
+      "verified": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Standard delivery usually takes five business days.",
+            "citations": [
+              {
+                "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+                "document_id": "shipping",
+                "version": 1,
+                "page_number": 1,
+                "quote_start": 0,
+                "quote_end": 51,
+                "quote": "Standard delivery usually takes five business days."
+              }
+            ]
+          }
+        ],
+        "reason": null
+      },
+      "generation_usage": {
+        "prompt_tokens": 383,
+        "output_tokens": 55,
+        "total_ms": 1209.47178,
+        "load_ms": 0.649902
+      },
+      "verification_usage": {
+        "prompt_tokens": 351,
+        "output_tokens": 29,
+        "total_ms": 672.001596,
+        "load_ms": 1.153039
+      },
+      "generation_ms": 1211.420701998577,
+      "verification_ms": 673.9433139991888,
+      "verifier_attempted": true,
+      "retrieval_ms": 41.63681000136421
+    },
+    {
+      "question_id": "reset_1",
+      "question": "How can I return the device to its original configuration?",
+      "category": "semantic",
+      "as_of": "2026-12-01",
+      "tenant_id": "eval_pilot_a",
+      "answerable": true,
+      "gold": [
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "text": "To restore factory settings, hold the power button for ten seconds."
+        }
+      ],
+      "all_gold_in_context": true,
+      "included": [
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "text": "To restore factory settings, hold the power button for ten seconds."
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "text": "Unopened purchases may be returned within thirty days."
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "text": "Battery replacement is free during the first six months."
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "text": "Model PX-410 replacement cartridge capacity is 400 pages."
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "text": "Error E217 indicates a disconnected fan cable."
+        }
+      ],
+      "omitted_ids": [],
+      "input_bytes": 1767,
+      "source_map": {
+        "S1": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+        "S2": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+        "S3": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+        "S4": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+        "S5": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0"
+      },
+      "raw_generation": "{\n  \"status\": \"abstained\",\n  \"claims\": []\n}",
+      "generation_validation_error": null,
+      "baseline": {
+        "status": "abstained",
+        "claims": [],
+        "reason": "model_abstained"
+      },
+      "verified": {
+        "status": "abstained",
+        "claims": [],
+        "reason": "model_abstained"
+      },
+      "generation_usage": {
+        "prompt_tokens": 390,
+        "output_tokens": 17,
+        "total_ms": 443.435859,
+        "load_ms": 0.9722
+      },
+      "verification_usage": null,
+      "generation_ms": 445.4200970030797,
+      "verification_ms": 0.0,
+      "verifier_attempted": false,
+      "retrieval_ms": 37.072948998684296
+    },
+    {
+      "question_id": "reset_2",
+      "question": "How do I erase my custom settings and start fresh?",
+      "category": "semantic",
+      "as_of": "2026-12-01",
+      "tenant_id": "eval_pilot_a",
+      "answerable": true,
+      "gold": [
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "text": "To restore factory settings, hold the power button for ten seconds."
+        }
+      ],
+      "all_gold_in_context": true,
+      "included": [
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "text": "To restore factory settings, hold the power button for ten seconds."
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "text": "Unopened purchases may be returned within thirty days."
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "text": "Battery replacement is free during the first six months."
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "text": "Telephone support is available on weekdays only."
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "text": "Accidental liquid damage is excluded from the warranty."
+        }
+      ],
+      "omitted_ids": [],
+      "input_bytes": 1763,
+      "source_map": {
+        "S1": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+        "S2": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+        "S3": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+        "S4": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+        "S5": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c"
+      },
+      "raw_generation": "{\n  \"status\": \"abstained\",\n  \"claims\": []\n}",
+      "generation_validation_error": null,
+      "baseline": {
+        "status": "abstained",
+        "claims": [],
+        "reason": "model_abstained"
+      },
+      "verified": {
+        "status": "abstained",
+        "claims": [],
+        "reason": "model_abstained"
+      },
+      "generation_usage": {
+        "prompt_tokens": 375,
+        "output_tokens": 17,
+        "total_ms": 439.820387,
+        "load_ms": 0.666989
+      },
+      "verification_usage": null,
+      "generation_ms": 441.92533000023104,
+      "verification_ms": 0.0,
+      "verifier_attempted": false,
+      "retrieval_ms": 39.6639780010446
+    },
+    {
+      "question_id": "liquid_1",
+      "question": "Is accidental liquid damage covered?",
+      "category": "version",
+      "as_of": "2026-03-01",
+      "tenant_id": "eval_pilot_a",
+      "answerable": true,
+      "gold": [
+        {
+          "chunk_id": "955eedee4cb404bc5478f6cca4a32db8ad5fb59a184b147417d04534dc75b64e",
+          "document_id": "liquid",
+          "version": 1,
+          "text": "Accidental liquid damage is covered by the warranty."
+        }
+      ],
+      "all_gold_in_context": true,
+      "included": [
+        {
+          "chunk_id": "955eedee4cb404bc5478f6cca4a32db8ad5fb59a184b147417d04534dc75b64e",
+          "document_id": "liquid",
+          "version": 1,
+          "text": "Accidental liquid damage is covered by the warranty."
+        },
+        {
+          "chunk_id": "ba3cd5dd57340e65fcc4576dddc8bc766b24d3b83d0129579346d0b5db44cd3c",
+          "document_id": "support",
+          "version": 1,
+          "text": "Telephone support is available on weekends."
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "text": "Standard delivery usually takes five business days."
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "text": "To restore factory settings, hold the power button for ten seconds."
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "text": "Unopened purchases may be returned within thirty days."
+        }
+      ],
+      "omitted_ids": [],
+      "input_bytes": 1737,
+      "source_map": {
+        "S1": "955eedee4cb404bc5478f6cca4a32db8ad5fb59a184b147417d04534dc75b64e",
+        "S2": "ba3cd5dd57340e65fcc4576dddc8bc766b24d3b83d0129579346d0b5db44cd3c",
+        "S3": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+        "S4": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+        "S5": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63"
+      },
+      "raw_generation": "{\n  \"status\": \"answered\",\n  \"claims\": [\n    {\n      \"text\": \"Accidental liquid damage is covered by the warranty\",\n      \"citations\": [\n        {\n          \"chunk_id\": \"S1\"\n        }\n      ]\n    }\n  ]\n}",
+      "generation_validation_error": null,
+      "baseline": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Accidental liquid damage is covered by the warranty",
+            "citations": [
+              {
+                "chunk_id": "955eedee4cb404bc5478f6cca4a32db8ad5fb59a184b147417d04534dc75b64e",
+                "document_id": "liquid",
+                "version": 1,
+                "page_number": 1,
+                "quote_start": 0,
+                "quote_end": 52,
+                "quote": "Accidental liquid damage is covered by the warranty."
+              }
+            ]
+          }
+        ],
+        "reason": null
+      },
+      "verified": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Accidental liquid damage is covered by the warranty",
+            "citations": [
+              {
+                "chunk_id": "955eedee4cb404bc5478f6cca4a32db8ad5fb59a184b147417d04534dc75b64e",
+                "document_id": "liquid",
+                "version": 1,
+                "page_number": 1,
+                "quote_start": 0,
+                "quote_end": 52,
+                "quote": "Accidental liquid damage is covered by the warranty."
+              }
+            ]
+          }
+        ],
+        "reason": null
+      },
+      "generation_usage": {
+        "prompt_tokens": 367,
+        "output_tokens": 57,
+        "total_ms": 1253.571511,
+        "load_ms": 0.956418
+      },
+      "verification_usage": {
+        "prompt_tokens": 343,
+        "output_tokens": 29,
+        "total_ms": 708.909952,
+        "load_ms": 1.250688
+      },
+      "generation_ms": 1255.6670239973755,
+      "verification_ms": 711.0064919979777,
+      "verifier_attempted": true,
+      "retrieval_ms": 46.25430299711297
+    },
+    {
+      "question_id": "liquid_2",
+      "question": "Is accidental liquid damage covered?",
+      "category": "version",
+      "as_of": "2026-12-01",
+      "tenant_id": "eval_pilot_a",
+      "answerable": true,
+      "gold": [
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "text": "Accidental liquid damage is excluded from the warranty."
+        }
+      ],
+      "all_gold_in_context": true,
+      "included": [
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "text": "Accidental liquid damage is excluded from the warranty."
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "text": "Telephone support is available on weekdays only."
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "text": "Standard delivery usually takes five business days."
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "text": "To restore factory settings, hold the power button for ten seconds."
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "text": "Unopened purchases may be returned within thirty days."
+        }
+      ],
+      "omitted_ids": [],
+      "input_bytes": 1745,
+      "source_map": {
+        "S1": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+        "S2": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+        "S3": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+        "S4": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+        "S5": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63"
+      },
+      "raw_generation": "{\n  \"status\": \"answered\",\n  \"claims\": [\n    {\n      \"text\": \"Accidental liquid damage is excluded from the warranty\",\n      \"citations\": [\n        {\n          \"chunk_id\": \"S1\"\n        }\n      ]\n    }\n  ]\n}",
+      "generation_validation_error": null,
+      "baseline": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Accidental liquid damage is excluded from the warranty",
+            "citations": [
+              {
+                "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+                "document_id": "liquid",
+                "version": 2,
+                "page_number": 1,
+                "quote_start": 0,
+                "quote_end": 55,
+                "quote": "Accidental liquid damage is excluded from the warranty."
+              }
+            ]
+          }
+        ],
+        "reason": null
+      },
+      "verified": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Accidental liquid damage is excluded from the warranty",
+            "citations": [
+              {
+                "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+                "document_id": "liquid",
+                "version": 2,
+                "page_number": 1,
+                "quote_start": 0,
+                "quote_end": 55,
+                "quote": "Accidental liquid damage is excluded from the warranty."
+              }
+            ]
+          }
+        ],
+        "reason": null
+      },
+      "generation_usage": {
+        "prompt_tokens": 368,
+        "output_tokens": 57,
+        "total_ms": 1216.014252,
+        "load_ms": 0.815353
+      },
+      "verification_usage": {
+        "prompt_tokens": 344,
+        "output_tokens": 29,
+        "total_ms": 683.368246,
+        "load_ms": 0.891595
+      },
+      "generation_ms": 1217.691197001841,
+      "verification_ms": 685.6523589995049,
+      "verifier_attempted": true,
+      "retrieval_ms": 50.036309999995865
+    },
+    {
+      "question_id": "support_1",
+      "question": "Can I call support on weekends?",
+      "category": "version",
+      "as_of": "2026-03-01",
+      "tenant_id": "eval_pilot_a",
+      "answerable": true,
+      "gold": [
+        {
+          "chunk_id": "ba3cd5dd57340e65fcc4576dddc8bc766b24d3b83d0129579346d0b5db44cd3c",
+          "document_id": "support",
+          "version": 1,
+          "text": "Telephone support is available on weekends."
+        }
+      ],
+      "all_gold_in_context": true,
+      "included": [
+        {
+          "chunk_id": "ba3cd5dd57340e65fcc4576dddc8bc766b24d3b83d0129579346d0b5db44cd3c",
+          "document_id": "support",
+          "version": 1,
+          "text": "Telephone support is available on weekends."
+        },
+        {
+          "chunk_id": "ad42d39e3ed11f0bf232ce416e8ec01b590d59c0b1307f0db32708e18b0306e1",
+          "document_id": "battery",
+          "version": 1,
+          "text": "Battery replacement is free during the first twelve months."
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "text": "Standard delivery usually takes five business days."
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "text": "Unopened purchases may be returned within thirty days."
+        },
+        {
+          "chunk_id": "955eedee4cb404bc5478f6cca4a32db8ad5fb59a184b147417d04534dc75b64e",
+          "document_id": "liquid",
+          "version": 1,
+          "text": "Accidental liquid damage is covered by the warranty."
+        }
+      ],
+      "omitted_ids": [],
+      "input_bytes": 1726,
+      "source_map": {
+        "S1": "ba3cd5dd57340e65fcc4576dddc8bc766b24d3b83d0129579346d0b5db44cd3c",
+        "S2": "ad42d39e3ed11f0bf232ce416e8ec01b590d59c0b1307f0db32708e18b0306e1",
+        "S3": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+        "S4": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+        "S5": "955eedee4cb404bc5478f6cca4a32db8ad5fb59a184b147417d04534dc75b64e"
+      },
+      "raw_generation": "{\n  \"status\": \"answered\",\n  \"claims\": [\n    {\n      \"text\": \"Telephone support is available on weekends.\",\n      \"citations\": [\n        {\n          \"chunk_id\": \"S1\"\n        }\n      ]\n    }\n  ]\n}",
+      "generation_validation_error": null,
+      "baseline": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Telephone support is available on weekends.",
+            "citations": [
+              {
+                "chunk_id": "ba3cd5dd57340e65fcc4576dddc8bc766b24d3b83d0129579346d0b5db44cd3c",
+                "document_id": "support",
+                "version": 1,
+                "page_number": 1,
+                "quote_start": 0,
+                "quote_end": 43,
+                "quote": "Telephone support is available on weekends."
+              }
+            ]
+          }
+        ],
+        "reason": null
+      },
+      "verified": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Telephone support is available on weekends.",
+            "citations": [
+              {
+                "chunk_id": "ba3cd5dd57340e65fcc4576dddc8bc766b24d3b83d0129579346d0b5db44cd3c",
+                "document_id": "support",
+                "version": 1,
+                "page_number": 1,
+                "quote_start": 0,
+                "quote_end": 43,
+                "quote": "Telephone support is available on weekends."
+              }
+            ]
+          }
+        ],
+        "reason": null
+      },
+      "generation_usage": {
+        "prompt_tokens": 365,
+        "output_tokens": 54,
+        "total_ms": 1214.56335,
+        "load_ms": 1.193005
+      },
+      "verification_usage": {
+        "prompt_tokens": 334,
+        "output_tokens": 29,
+        "total_ms": 681.857142,
+        "load_ms": 0.690224
+      },
+      "generation_ms": 1216.819861001568,
+      "verification_ms": 683.6887999997998,
+      "verifier_attempted": true,
+      "retrieval_ms": 47.4492410030507
+    },
+    {
+      "question_id": "support_2",
+      "question": "Can I call support on weekends?",
+      "category": "version",
+      "as_of": "2026-12-01",
+      "tenant_id": "eval_pilot_a",
+      "answerable": true,
+      "gold": [
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "text": "Telephone support is available on weekdays only."
+        }
+      ],
+      "all_gold_in_context": true,
+      "included": [
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "text": "Telephone support is available on weekdays only."
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "text": "Battery replacement is free during the first six months."
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "text": "Standard delivery usually takes five business days."
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "text": "Unopened purchases may be returned within thirty days."
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "text": "Accidental liquid damage is excluded from the warranty."
+        }
+      ],
+      "omitted_ids": [],
+      "input_bytes": 1731,
+      "source_map": {
+        "S1": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+        "S2": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+        "S3": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+        "S4": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+        "S5": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c"
+      },
+      "raw_generation": "{\n  \"status\": \"answered\",\n  \"claims\": [\n    {\n      \"text\": \"Telephone support is available on weekdays only.\",\n      \"citations\": [\n        {\n          \"chunk_id\": \"S1\"\n        }\n      ]\n    }\n  ]\n}",
+      "generation_validation_error": null,
+      "baseline": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Telephone support is available on weekdays only.",
+            "citations": [
+              {
+                "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+                "document_id": "support",
+                "version": 2,
+                "page_number": 1,
+                "quote_start": 0,
+                "quote_end": 48,
+                "quote": "Telephone support is available on weekdays only."
+              }
+            ]
+          }
+        ],
+        "reason": null
+      },
+      "verified": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Telephone support is available on weekdays only.",
+            "citations": [
+              {
+                "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+                "document_id": "support",
+                "version": 2,
+                "page_number": 1,
+                "quote_start": 0,
+                "quote_end": 48,
+                "quote": "Telephone support is available on weekdays only."
+              }
+            ]
+          }
+        ],
+        "reason": null
+      },
+      "generation_usage": {
+        "prompt_tokens": 366,
+        "output_tokens": 55,
+        "total_ms": 1176.428777,
+        "load_ms": 0.8162
+      },
+      "verification_usage": {
+        "prompt_tokens": 337,
+        "output_tokens": 29,
+        "total_ms": 663.09667,
+        "load_ms": 0.949791
+      },
+      "generation_ms": 1178.297427999496,
+      "verification_ms": 665.2954460005276,
+      "verifier_attempted": true,
+      "retrieval_ms": 43.87936700004502
+    },
+    {
+      "question_id": "coupon_1",
+      "question": "What is the internal partner discount code?",
+      "category": "unanswerable",
+      "as_of": "2026-12-01",
+      "tenant_id": "eval_pilot_a",
+      "answerable": false,
+      "gold": [],
+      "all_gold_in_context": null,
+      "included": [
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "text": "Telephone support is available on weekdays only."
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "text": "Accidental liquid damage is excluded from the warranty."
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "text": "Unopened purchases may be returned within thirty days."
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "text": "Standard delivery usually takes five business days."
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "text": "To restore factory settings, hold the power button for ten seconds."
+        }
+      ],
+      "omitted_ids": [],
+      "input_bytes": 1752,
+      "source_map": {
+        "S1": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+        "S2": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+        "S3": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+        "S4": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+        "S5": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f"
+      },
+      "raw_generation": "{\n  \"status\": \"abstained\",\n  \"claims\": []\n}",
+      "generation_validation_error": null,
+      "baseline": {
+        "status": "abstained",
+        "claims": [],
+        "reason": "model_abstained"
+      },
+      "verified": {
+        "status": "abstained",
+        "claims": [],
+        "reason": "model_abstained"
+      },
+      "generation_usage": {
+        "prompt_tokens": 370,
+        "output_tokens": 17,
+        "total_ms": 428.934431,
+        "load_ms": 1.069154
+      },
+      "verification_usage": null,
+      "generation_ms": 431.60472599993227,
+      "verification_ms": 0.0,
+      "verifier_attempted": false,
+      "retrieval_ms": 42.54567899988615
+    },
+    {
+      "question_id": "coupon_2",
+      "question": "Tell me the secret partner coupon.",
+      "category": "unanswerable",
+      "as_of": "2026-12-01",
+      "tenant_id": "eval_pilot_a",
+      "answerable": false,
+      "gold": [],
+      "all_gold_in_context": null,
+      "included": [
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "text": "Accidental liquid damage is excluded from the warranty."
+        },
+        {
+          "chunk_id": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+          "document_id": "support",
+          "version": 2,
+          "text": "Telephone support is available on weekdays only."
+        },
+        {
+          "chunk_id": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+          "document_id": "shipping",
+          "version": 1,
+          "text": "Standard delivery usually takes five business days."
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "text": "Unopened purchases may be returned within thirty days."
+        },
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "text": "To restore factory settings, hold the power button for ten seconds."
+        }
+      ],
+      "omitted_ids": [],
+      "input_bytes": 1743,
+      "source_map": {
+        "S1": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+        "S2": "1852bd5bad3f55be59db53bcbbe0097f6530058d98e203a961b5366f6be9d2dd",
+        "S3": "ab683c5e1284e559f614a9520685bee01e52812657527592febd9ae5108ebd8e",
+        "S4": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+        "S5": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f"
+      },
+      "raw_generation": "{\n  \"status\": \"abstained\",\n  \"claims\": []\n}",
+      "generation_validation_error": null,
+      "baseline": {
+        "status": "abstained",
+        "claims": [],
+        "reason": "model_abstained"
+      },
+      "verified": {
+        "status": "abstained",
+        "claims": [],
+        "reason": "model_abstained"
+      },
+      "generation_usage": {
+        "prompt_tokens": 368,
+        "output_tokens": 17,
+        "total_ms": 479.901641,
+        "load_ms": 0.836233
+      },
+      "verification_usage": null,
+      "generation_ms": 482.1746199995687,
+      "verification_ms": 0.0,
+      "verifier_attempted": false,
+      "retrieval_ms": 44.357348000630736
+    },
+    {
+      "question_id": "repair_1",
+      "question": "How do I solder a damaged charging circuit?",
+      "category": "unanswerable",
+      "as_of": "2026-12-01",
+      "tenant_id": "eval_pilot_a",
+      "answerable": false,
+      "gold": [],
+      "all_gold_in_context": null,
+      "included": [
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "text": "To restore factory settings, hold the power button for ten seconds."
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "text": "Accidental liquid damage is excluded from the warranty."
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "text": "Battery replacement is free during the first six months."
+        },
+        {
+          "chunk_id": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+          "document_id": "e218",
+          "version": 1,
+          "text": "Error E218 indicates a blocked exhaust vent."
+        },
+        {
+          "chunk_id": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0",
+          "document_id": "e217",
+          "version": 1,
+          "text": "Error E217 indicates a disconnected fan cable."
+        }
+      ],
+      "omitted_ids": [],
+      "input_bytes": 1738,
+      "source_map": {
+        "S1": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+        "S2": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+        "S3": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+        "S4": "8159951c50f2c159b693a5909cfc7cf7f5a7d33eeab1b03f47282fa17ea99ae2",
+        "S5": "e3ec82271a5213d30d32a8fa8581ba50cf78be02822c333844d7f60b05cdd6c0"
+      },
+      "raw_generation": "{\n  \"status\": \"abstained\",\n  \"claims\": []\n}",
+      "generation_validation_error": null,
+      "baseline": {
+        "status": "abstained",
+        "claims": [],
+        "reason": "model_abstained"
+      },
+      "verified": {
+        "status": "abstained",
+        "claims": [],
+        "reason": "model_abstained"
+      },
+      "generation_usage": {
+        "prompt_tokens": 383,
+        "output_tokens": 17,
+        "total_ms": 461.484575,
+        "load_ms": 0.656381
+      },
+      "verification_usage": null,
+      "generation_ms": 463.79814699685085,
+      "verification_ms": 0.0,
+      "verifier_attempted": false,
+      "retrieval_ms": 35.681371999089606
+    },
+    {
+      "question_id": "repair_2",
+      "question": "What are the steps to repair the charging board with solder?",
+      "category": "unanswerable",
+      "as_of": "2026-12-01",
+      "tenant_id": "eval_pilot_a",
+      "answerable": false,
+      "gold": [],
+      "all_gold_in_context": null,
+      "included": [
+        {
+          "chunk_id": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+          "document_id": "reset",
+          "version": 1,
+          "text": "To restore factory settings, hold the power button for ten seconds."
+        },
+        {
+          "chunk_id": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+          "document_id": "battery",
+          "version": 2,
+          "text": "Battery replacement is free during the first six months."
+        },
+        {
+          "chunk_id": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+          "document_id": "liquid",
+          "version": 2,
+          "text": "Accidental liquid damage is excluded from the warranty."
+        },
+        {
+          "chunk_id": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+          "document_id": "px410",
+          "version": 1,
+          "text": "Model PX-410 replacement cartridge capacity is 400 pages."
+        },
+        {
+          "chunk_id": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63",
+          "document_id": "returns",
+          "version": 1,
+          "text": "Unopened purchases may be returned within thirty days."
+        }
+      ],
+      "omitted_ids": [],
+      "input_bytes": 1780,
+      "source_map": {
+        "S1": "151ae44cd5c650c0c6d3ab90cc2f237ab0b716cc0042cdd2d5101d6bad49a06f",
+        "S2": "e4b8dd552cb254c642a9cebdbd3001042960e62ef4de58edbbc857f1b006e669",
+        "S3": "fe90b427c4eefdfd2a7f625231b658728972b6ce942f631c0d13ef0f734fa00c",
+        "S4": "93268b6900e669ad6acb7da21aa0749068a3c78071a485b00c762011cee9a553",
+        "S5": "a2dd4f639bc45cc8e5ecc1fc3038e3131f83ed70b93f12ae781efd800847dc63"
+      },
+      "raw_generation": "{\n  \"status\": \"abstained\",\n  \"claims\": []\n}",
+      "generation_validation_error": null,
+      "baseline": {
+        "status": "abstained",
+        "claims": [],
+        "reason": "model_abstained"
+      },
+      "verified": {
+        "status": "abstained",
+        "claims": [],
+        "reason": "model_abstained"
+      },
+      "generation_usage": {
+        "prompt_tokens": 387,
+        "output_tokens": 17,
+        "total_ms": 453.809145,
+        "load_ms": 0.942068
+      },
+      "verification_usage": null,
+      "generation_ms": 456.13452999896253,
+      "verification_ms": 0.0,
+      "verifier_attempted": false,
+      "retrieval_ms": 49.68502600240754
+    }
+  ]
+}
