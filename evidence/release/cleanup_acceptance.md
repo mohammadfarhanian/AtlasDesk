@@ -31,4 +31,4 @@ evaluated snapshot. No new accuracy claims are made.
 The public Hugging Face demo is unchanged.
 
 Local results reported by the project owner.
-GitHub cleanup branch CI: Pending.
+GitHub cleanup branch CI: PASS (run 48765597414, commit fb3d90a).
