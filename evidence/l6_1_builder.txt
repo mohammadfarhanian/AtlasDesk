@@ -1,6 +1,0 @@
-L6.1 builder verification
-Reconstructed prior repository from six user-visible cumulative ZIP patches.
-Command: python -m pytest -q -rs
-Actual: 67 passed, 9 skipped in 0.31s (10 new context cases passed).
-Python 3.13.5; project target Python 3.12. Missing rank_bm25 and local PostgreSQL DSN account for 2 and 7 skips respectively. Sentence Transformers unavailable in builder; no real inference/demo execution or provider call. No dependency or schema changes.
-Owner prior evidence: 66 passed in 1.17s; real adaptive and cross-encoder demo outputs supplied in chat. Target 76 passed locally after this patch.

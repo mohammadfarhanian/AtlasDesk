@@ -1,8 +1,8 @@
-# AtlasDesk — frozen evaluation evidence (L10.6 / L11.1)
+# Historical evaluation — frozen benchmark v1
 
 **Status: local portfolio prototype; not production-ready or full original MMD acceptance.**
 
-Owner reported 300 tests passed, zero skips, one Starlette/AnyIO deprecation warning (2.60 s). The reserved RAG run completed 96 questions with no operational failures. Environment reported: Python 3.12, RTX 4050 laptop GPU 6 GB, Ollama 0.40.21, qwen3:4b ID prefix 359d7dd4bcda (not full immutable digest). MiniLM embedding and cross-encoder revisions, database fingerprint and evaluated code hashes are recorded in the raw JSON.
+The reserved RAG run completed 96 questions with no operational failures. The 300-test result at evaluation time is distinct from the subsequent 360-test release. Environment reported: Python 3.12, RTX 4050 laptop GPU 6 GB, Ollama 0.40.21, qwen3:4b ID prefix 359d7dd4bcda (not full immutable digest). MiniLM embedding and cross-encoder revisions, database fingerprint and evaluated code hashes are recorded in the raw JSON.
 
 ## Results
 
@@ -23,14 +23,14 @@ Three malformed outputs were rejected; three supported answers were also rejecte
 
 Median combined retrieval 163.95 ms, generation 1548.53 ms, verification 798.23 ms (69 attempted), total measured component pipeline 2497.26 ms; nearest-rank p95 3948.32 ms across 96 rows. This excludes HTTP overhead and concurrent load; stage medians need not sum to total median.
 
-## Decision and release gaps
+## Interpretation and limitations
 
 Preserve original evaluated RAG configuration as a documented conservative demo, not a claim that verification improves overall accuracy. The question-aware experimental verifier was worse on development data; do not adopt it or tune on the reserved set. A changed model/prompt/configuration requires a new independent test set for unbiased claims. Deterministic citation validation and authorization are distinct from semantic verification and remain mandatory.
 
-Before release: check clean checkout/lockfile, PDF/DOCX/HTML ingestion and job status requirements, readiness, CI, packaging and local smoke. The full original scope also requires independently reviewed labels, more realistic long sources/indirect injection, performance and security/load testing, and source-linked handoff evidence. In-memory sessions/tickets, synthetic order store, no durable audit or real human delivery, static demo auth and loopback-only server are explicit limitations. No owner approval to waive original requirements has been recorded. Do not claim production readiness, guaranteed hallucination prevention, or independent accuracy.
+Subsequent local release checks included frozen installation, multi-format ingestion, durable tickets/audit, readiness, CI and live HTTP smoke. They do not constitute a new answer benchmark. The full service still uses in-memory sessions, synthetic orders, local demo authentication and SQLite ticket/audit state; no real support delivery. Independent review, realistic long-document/indirect-injection, and performance/security load evaluation remain open. See [design](design.md) and [release acceptance](../evidence/release/local_acceptance.md).
 
 ## Verify archive
 
-From repository root: `sha256sum -c evidence/benchmark_v1/SHA256SUMS`. The manifest checks the actual evaluated source files, corpus, and frozen reports/review; it is not a signed attestation or a live rerun. Later changes to evaluated code require a new versioned evidence manifest, not an edit to this frozen record.
+From repository root: `uv run --frozen python scripts/verify_frozen_evidence.py`. The manifest checks the evaluated source archive, corpus and frozen reports/review; it is not a signed attestation or a live rerun. Do not apply old code hashes against current runtime files. The verifier also checks published corpus and report files against the frozen manifest.
 
-**L11.3 archive note:** the backend has since changed. Verify the frozen 30-entry historical snapshot with `uv run python scripts/verify_frozen_evidence.py` instead of checking old hashes against the current tree. No reserved rerun or model/prompt change is implied.
+Historical code and all 30 entries are in `evidence/benchmark_v1/evaluated_snapshot.zip`. Raw reports remain unchanged. The current retrieval and answer benchmark scripts can generate new reports in `evaluations/benchmark_v1/`; those are distinct from the frozen files. For question-aware experimental verifier replay, explicitly use the frozen development report or a newly generated compatible development report (`scripts/replay_verifier.py --input evidence/benchmark_v1/dev_answers_dense.json --validate-only`). Do not rerun/tune against reserved cases to improve reported numbers.

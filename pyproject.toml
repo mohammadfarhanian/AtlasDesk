@@ -1,7 +1,7 @@
 [project]
 name = "atlasdesk"
 version = "0.1.0"
-description = "Learning-first evidence-grounded support chatbot"
+description = "Multi-tenant document-grounded customer support chatbot"
 requires-python = ">=3.12,<3.14"
 dependencies = ["pypdf==5.9.0", "numpy==2.2.6", "fastapi==0.128.2", "pydantic==2.13.5", "uvicorn==0.48.0"]
 

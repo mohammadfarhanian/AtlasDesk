@@ -105,7 +105,7 @@ def replay(prepared, factory=QuestionAwareVerifier):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--input',type=Path,default=b.EVAL/'dev_answers_dense.json')
+    parser.add_argument('--input',type=Path,default=b.ROOT/'evidence/benchmark_v1/dev_answers_dense.json')
     parser.add_argument('--validate-only',action='store_true')
     args=parser.parse_args(); docs,qs,manifest=b.load()
     entries=b.prepare(docs,b.ROOT/'data/synthetic/benchmark_v1')
