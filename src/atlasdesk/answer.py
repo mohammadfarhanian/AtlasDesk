@@ -4,7 +4,8 @@ import json
 from typing import Protocol, Sequence
 
 from atlasdesk.advanced import RankedPassage
-from atlasdesk.context import Counter, Messages, PromptContext, SYSTEM_PROMPT, build_context
+from atlasdesk.context import Counter, MessageBudgetExceeded, Messages, PromptContext, SYSTEM_PROMPT, build_context
+from atlasdesk.diagnostics import report_failure
 
 ANSWER_PROMPT = SYSTEM_PROMPT + (
     ' Return only a JSON object with exactly two keys: status and claims. '
@@ -165,9 +166,15 @@ def generate_answer(context: PromptContext, generator: Generator) -> Answer:
         raise ValueError('use answer_context to construct a structured prompt')
     try:
         raw = generator.generate(context.messages)
+    except MessageBudgetExceeded:
+        report_failure('generation', 'input_budget')
+        return Answer('abstained', (), 'generator_error')
     except Exception:
+        # Provider failures must never bypass the structured-answer gate.
+        report_failure('generation', 'adapter_error')
         return Answer('abstained', (), 'generator_error')
     try:
         return validate_answer(raw, context)
     except InvalidAnswer:
+        report_failure('generation', 'invalid_response')
         return Answer('abstained', (), 'invalid_response')

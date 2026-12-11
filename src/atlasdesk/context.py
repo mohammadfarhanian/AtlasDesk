@@ -18,6 +18,10 @@ Messages = list[dict[str, str]]
 Counter = Callable[[Messages], int]
 
 
+class MessageBudgetExceeded(ValueError):
+    """The serialized message input exceeds the local adapter bound."""
+
+
 def _source_map(chunks: Sequence[Chunk], short_ids: bool) -> dict[str, Chunk]:
     return {(f'S{i}' if short_ids else c.chunk_id): c for i, c in enumerate(chunks, 1)}
 

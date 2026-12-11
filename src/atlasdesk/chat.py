@@ -15,6 +15,7 @@ from typing import Callable
 
 from atlasdesk.answer import Answer, answer_context
 from atlasdesk.context import serialized_bytes
+from atlasdesk.diagnostics import report_failure
 from atlasdesk.escalation import Handoff
 from atlasdesk.security import Principal, SourceNotFound
 from atlasdesk.verification import generate_verified_answer
@@ -206,8 +207,10 @@ class ChatService:
             if answer.status == "answered":
                 self._check_citations(authorization, answer, session.owner.tenant_id)
         except SourceNotFound:
+            report_failure('retrieval', 'source_changed')
             return ChatResult("rag", "abstained", "The supporting document changed. Please ask again.", "source_changed")
         except Exception:
+            report_failure('rag', 'pipeline_error')
             return ChatResult('rag', 'abstained', 'I could not reliably answer this question.', 'pipeline_error')
         draft = None
         text = answer.text

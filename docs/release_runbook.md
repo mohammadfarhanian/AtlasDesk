@@ -1,28 +1,56 @@
-# Release runbook — L11.5 candidate
+# Local setup and operations
 
-## Evidence from owner (L11.4)
-347 passed, zero skips, one Starlette/AnyIO deprecation warning. Owner supplied successful checksums, live PDF/DOCX/HTML ingestion smoke (2/1/1 chunks), invalid-file failed job record, and live HTTP smoke including readiness, authentication, citation isolation, order isolation, idempotent confirmation, and session closure. These results precede L11.5; rerun current tests.
+## Models and dependencies
 
-## Runtime state
-`serve_api.py` defaults to `.local/atlasdesk.sqlite3` (private file); optionally override with `ATLASDESK_STATE_DB` before startup. The standalone smoke app uses in-memory tickets unless this variable is set, so unset it before smoke to avoid polluting the demo. SQLite stores pending drafts (five minutes) and confirmed tickets with tenant/customer ownership, explicit consent and idempotent confirmation; confirmed records survive restarts even though tokens rotate. 1000 total draft/ticket rows; expired drafts pruned on propose. Confirmed records are retained until an operator archives/resets the local DB; no automatic deletion or customer erasure workflow. Use fictional data only. SQLite file is not encrypted. Never publish `.local/` or state DBs. Sessions stay in memory.
+Use the committed `uv.lock`: `uv lock --check` and `uv sync --frozen --extra embeddings --extra postgres --extra ui`. The supported environment is Linux x86_64 with Python 3.12. Download the pinned embedding/reranker snapshots only if missing (requires network access):
 
-For automatic insufficient-evidence handoffs, the stored packet includes attempted retrieval chunk IDs and failure reason; explicit handoff may have no retrieval packet. IDs reference `/v1/sources/{id}` and can become stale; no supervisor role/API or external delivery. Trusted filesystem operator can inspect audit counts using `uv run python scripts/inspect_state.py`, or a specific fictional ticket via `--ticket T-...`. Do not expose this command remotely. To reset demo state, stop the API and move the database into a private backup or delete it if no longer needed. No reset happens automatically.
+```bash
+uv run --frozen --extra embeddings python -c 'from huggingface_hub import snapshot_download; from atlasdesk.dense import MiniLMEmbedder; from atlasdesk.advanced import MiniLMReranker; snapshot_download(MiniLMEmbedder.spec.name, revision=MiniLMEmbedder.spec.revision); snapshot_download(MiniLMReranker.name, revision=MiniLMReranker.revision)'
+```
 
-Audit records include timestamp, request ID, normalized route, HTTP method and response status, bounded to the last 10,000 rows. No raw path, authorization, body, query text or customer ID is logged. Best-effort response-start logging: disconnects before response and some outer server failures are not captured; write errors are reported generically and do not roll back business actions. Not a complete transactional audit ledger. No claim that all failed requests or actions have durable audit evidence.
+Install [Ollama](https://ollama.com/) separately, start its local server and obtain `qwen3:4b` (`ollama pull qwen3:4b`). This is a multi-GB download. Check `ollama list`; historical readiness expects ID prefix `359d7dd4bcda`. A different model digest is a different configuration; do not change the readiness expectation blindly or assign historical metrics to new weights. Models are loaded from the local cache; no paid API or external service is required for local inference after setup. Docker Compose provisions the database only.
 
-## Model cache and fresh setup
-The frozen model revisions are in `src/atlasdesk/dense.py` and `advanced.py`. If the cache is missing, after approving network downloads, use `uv run --frozen --extra embeddings python -c 'from huggingface_hub import snapshot_download; from atlasdesk.dense import MiniLMEmbedder; from atlasdesk.advanced import MiniLMReranker; snapshot_download(MiniLMEmbedder.spec.name, revision=MiniLMEmbedder.spec.revision); snapshot_download(MiniLMReranker.name, revision=MiniLMReranker.revision)'`. This is a new download; no execution in builder. Install Ollama separately from official distribution, start it, obtain the approved Qwen3 model, compare `ollama list` with historical ID prefix. A different model digest is a different configuration; don't silently claim old results. Record full resolved digest locally if possible. No public tokens or paid API calls. Compose runs database only; app/LLM run on host to use existing GPU/runtime. Image tag is not immutable digest.
+Follow the [README quickstart](../README.md#run-locally). Keep backend port 8765 and Streamlit port 8501 on loopback. The launcher reserves the port and verifies credentials against the running listener before printing them. Keep it running; tokens rotate on restart. If login fails, run `uv run --frozen python scripts/check_login.py` and compare the token fingerprint against the printed one. Do not share tokens.
 
-## Release gates
-1. Preserve existing uv.lock; `uv lock --check` and frozen sync. Builder has no owner lockfile or Docker. If lock is missing, generate it locally using `uv lock` and review it; do not overwrite a working lockfile without reason. Record Python/uv versions and dependency hashes. CI workflow requires committed uv.lock. CI runs real DB tests with deterministic fixtures, no Ollama or model downloads; actual GitHub result pending.
-2. Fresh Compose database and full tests, seed pilot and run ingestion + HTTP smoke. Use separate port from development. Readiness is a bounded dependency probe, not full inference validation.
-3. Run UI demo manually; verify logout, citation view and restart persistence. Record test evidence and final GitHub CI URL; review tracked files, remove local tokens/state, and confirm fictional source rights and portfolio scope. Do not push until owner approves.
-4. Independent human question review, realistic long-document/indirect-injection/load evaluations, full-text SQL index, persistent sessions and production security remain outside demonstrated scope. Do not silently waive original acceptance requirements. A public portfolio prototype is a narrower scope than the original full MMD.
+## Controlled document ingestion
 
-No new dependencies, no RAG prompt/model changes. Historical source snapshot is intentionally unchanged. L11.5 is a release candidate, not an accepted release.
+Stage regular PDF, DOCX or HTML files under a private `<root>/<tenant>/<filename>` directory. Initialize PostgreSQL using the pilot seed first. Never write into frozen `bench_v1_*` namespaces. Example, from the repo root after configuring `ATLASDESK_DSN`:
 
-## Login startup correction (L11.6)
-The launcher reserves loopback port 8765 before constructing the app. It verifies anonymous rejection, all three customer credentials and Alice-to-Bob order isolation over the real HTTP listener before printing credentials. If the port is occupied or the self-check fails, no credentials are printed and the launcher exits. The 16-character SHA-256 prefix identifies the copied high-entropy demo token; it is not itself a login credential. Run `uv run --frozen python scripts/check_login.py` in a separate terminal, compare its fingerprint locally with the `alice fingerprint:` line, and expect HTTP 200. Never send or commit actual tokens. No changes to the authentication policy, token generation or RAG pipeline. The owner's reported 401 cause is not yet confirmed; these changes eliminate the prior misleading startup behavior and distinguish a copy mismatch from a server-side problem. L11.5 checksums refer to the prior candidate; use L11.6 checksums for changed files and the existing frozen benchmark verification for historical metrics.
+```bash
+mkdir -p -m 700 ~/atlasdesk-ingest/eval_pilot_a ~/atlasdesk-ingest/eval_pilot_b
+printf '<p>Demo replacement policy: 14 days.</p>\n' > ~/atlasdesk-ingest/eval_pilot_a/demo.html
+uv run --frozen --extra embeddings --extra postgres python scripts/ingest.py \
+  --root ~/atlasdesk-ingest --jobs ~/atlasdesk-ingest/jobs.sqlite --tenant eval_pilot_a \
+  index demo.html demo_replacement 1 2026-01-01
+```
 
-## Ticket list on reconnect (L11.7)
-The previous UI initialized its list to empty on every successful login, regardless of saved tickets. The sidebar only loaded persisted tickets after a manual refresh. The updated UI requests the authenticated customer's ticket list immediately after session creation; an unavailable list is displayed as an error/retry state rather than as an empty list. A true empty list is displayed separately. No persistence or authorization policy changed. The builder exercised the actual login branch using a Streamlit test double and tested the real API/SQLite confirm-close-reconnect flow, including a different customer's empty list. Actual browser confirmation remains an owner acceptance gate. Keep the backend running, use the same Alice identity, confirm a ticket using the button, record the ticket ID, sign out, reconnect and check that the same ID appears automatically. If it does not, use Refresh support tickets and report whether it appears. Do not delete the private state database or share credentials.
+Repeat the same flags with `status JOB_ID` to read the durable job result. To update a policy, submit a new version. Identical revision reindexing is supported. If an operation is interrupted, inspect the index before retrying; the job record may remain `processing` because the two databases do not share an atomic commit. Stop the API and **all** ingestion writers using this jobs DB. Use the same CLI flags with `recover JOB_ID --confirm-offline` to record the interrupted state. It records `interrupted` / `index_commit_unknown`, not a successful write or a rollback. The operator must independently reconcile PostgreSQL and decide whether to retry. Recovery never modifies the index and is not exposed as an HTTP write. No automatic startup recovery. One writer process only (CLI or API), and archive/rotate the job DB offline at its 1,000-row cap. No remote file upload or URL fetch.
+
+Optional metadata endpoints are enabled by setting **both** `ATLASDESK_INGEST_ROOT` and `ATLASDESK_INGEST_JOBS` to private absolute paths before starting the API. Operator tokens are separate from customer tokens. `POST /v1/documents` accepts filename, document_id, version and effective_from (`YYYY-MM-DD`); `GET /v1/jobs/{id}` is scoped to the operator tenant. Files must already be staged. Limits include 2 MiB raw file, 8 MiB declared expanded DOCX archive, 250 ZIP members, 200 units, 60,000 normalized characters and 256 chunks. Parsers are for controlled documents only, not a hostile-file sandbox; DOCX tables/layout and HTML CSS rendering are limited. PDF source units are pages; other formats use normalized text units.
+
+## Persistent state and privacy
+
+The server defaults to `.local/atlasdesk.sqlite3`; override with `ATLASDESK_STATE_DB`. It stores five-minute pending drafts and explicitly confirmed tickets with tenant/customer ownership. Tickets survive reconnects and restarts. The cap is 1,000 draft/ticket rows; expired drafts are pruned on propose. Confirmed records require operator archival/reset; no automated erasure. Use fictional data only; the SQLite file is not encrypted. Never publish state, tokens or staging directories.
+
+Automatic insufficient-evidence handoffs store attempted source IDs and a failure reason. Source IDs can become stale. There is no supervisor role/API or external delivery. A trusted local operator can inspect audit counts with `uv run --frozen python scripts/inspect_state.py`, or a fictional ticket with `--ticket T-...`. Do not expose this command remotely. To reset, stop the API and privately back up or remove the DB.
+
+Audit records contain timestamp, request ID, normalized route, HTTP method and response status, retained to 10,000 rows. They omit raw paths, credentials, query/body and customer ID. Best-effort response-start logging cannot capture every disconnect or failure; write errors do not roll back business actions. It is not a transactional audit ledger.
+
+## Verification
+
+The [baseline acceptance record](../evidence/release/local_acceptance.md) and [CI run](https://github.com/mohammadfarhanian/AtlasDesk/actions/runs/48535014554) document the December 10 release. Run current checks after any change. With the Compose database running and `ATLASDESK_DSN`/`ATLASDESK_TEST_DSN` set as in the README:
+
+```bash
+uv run --frozen --extra embeddings --extra postgres --extra ui pytest -q -rs --junitxml=release-results.xml
+uv run --frozen python scripts/check_test_report.py release-results.xml
+uv run --frozen python scripts/verify_frozen_evidence.py
+uv run --frozen python scripts/state_smoke.py
+unset ATLASDESK_STATE_DB
+uv run --frozen --extra embeddings --extra postgres python scripts/evaluate.py seed
+uv run --frozen --extra embeddings --extra postgres python scripts/ingestion_smoke.py
+uv run --frozen --extra embeddings --extra postgres python scripts/api_smoke.py
+```
+
+CI runs unit and real database tests with deterministic fixtures, not a live Ollama or model-download test. Readiness is a bounded dependency probe, not full inference validation. Browser checks: sign in, open a citation, verify scoped order and follow-up, confirm a ticket, reconnect and verify it remains. Stop servers with Ctrl+C; `docker compose -p atlasdesk-release down` retains the DB volume. Do not use `down -v` unless you intend to delete that database.
+
+For frozen evaluation verification and reproducible experiment commands, see [evaluation](release_evaluation.md). Production-scale load, independent human review and external support delivery are not demonstrated.

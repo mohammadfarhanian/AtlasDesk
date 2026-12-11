@@ -2,9 +2,10 @@
 import json
 from typing import Protocol
 
-from atlasdesk.answer import Answer, Generator, generate_answer, _object, _reject_constant
-from atlasdesk.context import PromptContext
-from atlasdesk.ollama import OllamaGenerator
+from atlasdesk.answer import Answer, Generator, SOURCE_ONLY_ANSWER_PROMPT, generate_answer, _object, _reject_constant
+from atlasdesk.context import MessageBudgetExceeded, Messages, PromptContext, serialized_bytes
+from atlasdesk.diagnostics import report_failure
+from atlasdesk.ollama import MAX_MESSAGE_BYTES, OllamaGenerator
 
 VERIFIER_SCHEMA = {
     'type': 'object', 'additionalProperties': False, 'required': ['verdicts'],
@@ -30,7 +31,7 @@ class Verifier(Protocol):
     def verify(self, context: PromptContext, answer: Answer) -> tuple[bool, ...]: ...
 
 
-def verifier_messages(context: PromptContext, answer: Answer):
+def verifier_messages(context: PromptContext, answer: Answer) -> Messages:
     # Supply whole original included passages to retain conditions outside quoted spans.
     refs = context.source_map
     by_id = {c.chunk_id: ref for ref, c in refs.items()}
@@ -43,6 +44,31 @@ def verifier_messages(context: PromptContext, answer: Answer):
     return [{'role': 'system', 'content': VERIFIER_PROMPT},
             {'role': 'user', 'content': json.dumps({'evidence': evidence, 'claims': claims},
                                                  ensure_ascii=False, separators=(',', ':'))}]
+
+
+
+def budgeted_verifier_messages(context: PromptContext, answer: Answer) -> Messages:
+    """Keep the original prompt when it fits; avoid repeating whole cited chunks otherwise.
+
+    Source-only citations have already been resolved to entire passages by Python.
+    All original evidence and claims remain available, including conflicting passages.
+    Quote-mode citations are never compacted; the adapter still enforces its bound.
+    """
+    messages = verifier_messages(context, answer)
+    if (serialized_bytes(messages) <= MAX_MESSAGE_BYTES
+            or context.system_prompt != SOURCE_ONLY_ANSWER_PROMPT):
+        return messages
+    body = json.loads(messages[1]['content'])
+    evidence = {row['chunk_id']: row['text'] for row in body['evidence']}
+    citations = [citation for claim in body['claims'] for citation in claim['citations']]
+    if any(citation['quote'] != evidence[citation['chunk_id']] for citation in citations):
+        return messages
+    for citation in citations:
+        del citation['quote']
+    prompt = VERIFIER_PROMPT.replace('Consider the full cited passages, not just the quotes,',
+                                     'Resolve citation IDs to their full passages')
+    return [{'role': 'system', 'content': prompt},
+            {'role': 'user', 'content': json.dumps(body, ensure_ascii=False, separators=(',', ':'))}]
 
 
 def parse_verdicts(raw: str, count: int) -> tuple[bool, ...]:
@@ -71,7 +97,7 @@ class OllamaVerifier(OllamaGenerator):
         self.last_usage = None
         if answer.status != 'answered' or not answer.claims:
             raise ValueError('No claims to verify')
-        raw = self._generate(verifier_messages(context, answer), VERIFIER_SCHEMA)
+        raw = self._generate(budgeted_verifier_messages(context, answer), VERIFIER_SCHEMA)
         return parse_verdicts(raw, len(answer.claims))
 
 
@@ -90,7 +116,12 @@ def verify_answer(context: PromptContext, answer: Answer, verifier: Verifier) ->
         if (type(verdicts) is not tuple or len(verdicts) != len(answer.claims)
                 or any(type(v) is not bool for v in verdicts)):
             raise ValueError('Malformed verifier result')
+    except MessageBudgetExceeded:
+        report_failure('verification', 'input_budget')
+        return Answer('abstained', (), 'verifier_error')
     except Exception:
+        # External adapters can raise arbitrary errors; never release an unverified answer.
+        report_failure('verification', 'adapter_or_verdict_error')
         return Answer('abstained', (), 'verifier_error')
     if not all(verdicts):
         return Answer('abstained', (), 'unsupported_claim')

@@ -1,6 +1,6 @@
 """Local Ollama tool selection. No execution or credentials in the model prompt."""
 from copy import deepcopy
-from atlasdesk.ollama import OllamaGenerator
+from atlasdesk.ollama import CONTEXT_TOKENS, OLLAMA_MODEL, OllamaGenerator
 from atlasdesk.support import InvalidToolCall
 
 ORDER_TOOL = {
@@ -24,7 +24,7 @@ class OllamaOrderSelector(OllamaGenerator):
         if not isinstance(question, str) or len(question) > 1000:
             raise InvalidToolCall('Invalid question')
         payload = {
-            'model': 'qwen3:4b', 'stream': False, 'think': False,
+            'model': OLLAMA_MODEL, 'stream': False, 'think': False,
             'messages': [
                 {'role': 'system', 'content': 'This is an order-status-only operation. '
                  'Request get_order_status for the single explicit order ID in the question. '
@@ -32,7 +32,7 @@ class OllamaOrderSelector(OllamaGenerator):
                 {'role': 'user', 'content': question},
             ],
             'tools': [deepcopy(ORDER_TOOL)],
-            'options': {'temperature': 0, 'num_ctx': 4096, 'num_predict': 256},
+            'options': {'temperature': 0, 'num_ctx': CONTEXT_TOKENS, 'num_predict': 256},
         }
         # Retry only a completed response explicitly marked as truncated.
         # Never execute or recover a partial tool call from generated prose.
@@ -40,7 +40,7 @@ class OllamaOrderSelector(OllamaGenerator):
             payload['options']['num_predict'] = limit
             result = self._post(deepcopy(payload))
             valid_envelope = (isinstance(result, dict)
-                              and result.get('model') == 'qwen3:4b'
+                              and result.get('model') == OLLAMA_MODEL
                               and result.get('done') is True)
             reason = result.get('done_reason') if valid_envelope else None
             tokens = result.get('eval_count') if valid_envelope else None

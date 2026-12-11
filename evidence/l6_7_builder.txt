@@ -1,3 +1,0 @@
-Builder: PYTHONPATH=src pytest -q -rs
-94 passed, 9 skipped in 0.46s.
-All 12 new tests passed; mocked transport only. No local Ollama or PostgreSQL live test run in builder. Nine existing skips: seven DB integration and two BM25 dependency checks.
