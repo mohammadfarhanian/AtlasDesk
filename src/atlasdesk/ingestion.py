@@ -1,4 +1,5 @@
 """Controlled local text ingestion. Not an untrusted public file-upload sandbox."""
+from contextlib import closing
 from datetime import date
 from hashlib import sha256
 from html.parser import HTMLParser
@@ -181,19 +182,49 @@ class IngestionService:
         self.store = store
         self.embedder_factory = embedder_factory
         self.lock = Lock()
-        with sqlite3.connect(self.jobs_path) as db:
+        with closing(sqlite3.connect(self.jobs_path)) as db, db:
             db.execute('''CREATE TABLE IF NOT EXISTS jobs (job_id TEXT PRIMARY KEY,
               tenant TEXT NOT NULL, document_id TEXT NOT NULL, version INTEGER NOT NULL,
               effective_from TEXT NOT NULL, filename TEXT NOT NULL, status TEXT NOT NULL,
               checksum TEXT, units INTEGER, chunks INTEGER, error TEXT)''')
 
     def get(self, tenant, job_id):
-        with sqlite3.connect(self.jobs_path) as db:
+        with closing(sqlite3.connect(self.jobs_path)) as db, db:
             db.row_factory = sqlite3.Row
             row = db.execute('SELECT * FROM jobs WHERE tenant=? AND job_id=?',(tenant,job_id)).fetchone()
         if row is None:
             raise JobNotFound()
         return {k: row[k] for k in row.keys() if k != 'tenant'}
+
+    def mark_interrupted(self, tenant: str, job_id: str, *, confirm_offline: bool) -> dict:
+        """Record an operator-confirmed interrupted job, not a proven rollback.
+
+        The caller must stop ALL writers sharing the jobs DB first. The instance
+        lock only protects against concurrent operations in this service instance.
+        Never infer PostgreSQL commit status from the SQLite record.
+        """
+        if confirm_offline is not True:
+            raise InvalidDocument('Offline operator confirmation required')
+        if not self.lock.acquire(blocking=False):
+            raise IngestionBusy()
+        try:
+            with closing(sqlite3.connect(self.jobs_path)) as db, db:
+                db.execute('BEGIN IMMEDIATE')
+                row = db.execute('SELECT status FROM jobs WHERE tenant=? AND job_id=?',
+                                 (tenant, job_id)).fetchone()
+                if row is None:
+                    raise JobNotFound()
+                if row[0] == 'interrupted':
+                    # Idempotent operator retry; no new state transition.
+                    pass
+                elif row[0] == 'processing':
+                    db.execute("UPDATE jobs SET status='interrupted', error='index_commit_unknown' "
+                               "WHERE tenant=? AND job_id=? AND status='processing'", (tenant, job_id))
+                else:
+                    raise InvalidDocument('Only processing jobs can be marked interrupted')
+            return self.get(tenant, job_id)
+        finally:
+            self.lock.release()
 
     def run(self, tenant, filename, document_id, version, effective_from):
         if not IDENT.fullmatch(tenant) or not IDENT.fullmatch(document_id) or not NAME.fullmatch(filename) or type(version) is not int or not 1 <= version <= 2_147_483_647 or type(effective_from) is not date:
@@ -202,21 +233,20 @@ class IngestionService:
             raise IngestionBusy()
         try:
             job = uuid4().hex
-            with sqlite3.connect(self.jobs_path) as db:
+            with closing(sqlite3.connect(self.jobs_path)) as db, db:
                 db.execute('BEGIN IMMEDIATE')
                 if db.execute('SELECT count(*) FROM jobs').fetchone()[0] >= 1000:
                     raise IngestionBusy()
                 db.execute('INSERT INTO jobs VALUES (?,?,?,?,?,?,?,NULL,NULL,NULL,NULL)', (job,tenant,document_id,version,effective_from.isoformat(),filename,'processing'))
-            digest = None; count = None; n = None
+            digest = count = n = None
             try:
                 raw = _read_staged(self.root,tenant,filename)
                 pages = parse_staged(raw,filename,tenant_id=tenant,document_id=document_id,version=version)
-                digest = pages[0].checksum; count = len(pages)
+                digest = pages[0].checksum
+                count = len(pages)
                 chunks = chunk_pages(pages)
                 if len(chunks) > MAX_CHUNKS:
                     raise InvalidDocument('Chunk limit')
-                n = self.store.index_revision(chunks,tenant_id=tenant,effective_from=effective_from,embedder=self.embedder_factory())
-                status,error = 'indexed',None
             except (InvalidDocument, OSError):
                 status, error = 'failed', 'invalid_or_unavailable_file'
                 report_failure('ingestion', 'invalid_or_unavailable_file')
@@ -224,7 +254,18 @@ class IngestionService:
                 # Backend errors may include document text or a DSN. Log only the category.
                 status, error = 'failed', 'indexing_failed'
                 report_failure('ingestion', 'indexing_failed')
-            with sqlite3.connect(self.jobs_path) as db:
+            else:
+                try:
+                    n = self.store.index_revision(
+                        chunks, tenant_id=tenant, effective_from=effective_from,
+                        embedder=self.embedder_factory(),
+                    )
+                    status, error = 'indexed', None
+                except Exception:
+                    # A storage/embedding failure (including OSError) is not a bad file.
+                    status, error = 'failed', 'indexing_failed'
+                    report_failure('ingestion', 'indexing_failed')
+            with closing(sqlite3.connect(self.jobs_path)) as db, db:
                 db.execute('UPDATE jobs SET status=?,checksum=?,units=?,chunks=?,error=? WHERE job_id=?',(status,digest,count,n,error,job))
             return self.get(tenant,job)
         finally:

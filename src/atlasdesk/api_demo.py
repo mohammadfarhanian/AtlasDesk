@@ -45,4 +45,11 @@ def build_demo():
         tokens.update({p.subject: token_urlsafe(32) for p in operators})
         operator_auth = TokenAuthenticator({token_digest(tokens[p.subject]): p for p in operators})
         ingestion = IngestionService(root, jobs, PostgresIndex(dsn), MiniLMEmbedder)
-    return create_app(auth, chat, knowledge, orders, escalations, mode='live-local', readiness=lambda: demo_ready(dsn, embedder.spec, ('eval_pilot_a','eval_pilot_b')), ingestion=ingestion, operator_auth=operator_auth, audit=state.audit if state else None), tokens
+    app = create_app(
+        auth, chat, knowledge, orders, escalations,
+        mode='live-local',
+        readiness=lambda: demo_ready(dsn, embedder.spec, ('eval_pilot_a', 'eval_pilot_b')),
+        ingestion=ingestion, operator_auth=operator_auth,
+        audit=state.audit if state else None,
+    )
+    return app, tokens
