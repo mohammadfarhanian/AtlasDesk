@@ -7,6 +7,8 @@ from secrets import token_hex
 import anyio
 from starlette.responses import JSONResponse
 
+from atlasdesk.diagnostics import request_id, report_failure
+
 MAX_BODY_BYTES = 16384
 
 
@@ -34,8 +36,12 @@ class HTTPBoundary:
         ident = token_hex(16)
         scope.setdefault('state', {})['request_id'] = ident
 
+        response_started = False
+
         async def send_headers(message):
+            nonlocal response_started
             if message['type'] == 'http.response.start':
+                response_started = True
                 headers = [(k, v) for k,v in message['headers']
                            if k.lower() not in (b'cache-control', b'x-request-id')]
                 message = {**message, 'headers': headers + [(b'cache-control', b'no-store'), (b'x-request-id', ident.encode())]}
@@ -89,4 +95,15 @@ class HTTPBoundary:
                 return await receive()
             delivered = True
             return {'type':'http.request','body':bytes(body),'more_body':False}
-        return await self.app(scope, replay, send_headers)
+        correlation = request_id.set(ident)
+        try:
+            return await self.app(scope, replay, send_headers)
+        except Exception:
+            # Catch unexpected failures before response start, preventing default server
+            # traceback logging of private exception messages. Do not mask partial sends.
+            report_failure('http', 'unexpected_error')
+            if response_started:
+                raise
+            return await reject(500, 'Service unavailable')
+        finally:
+            request_id.reset(correlation)

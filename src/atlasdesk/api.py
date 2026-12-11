@@ -8,6 +8,7 @@ from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
+from atlasdesk.diagnostics import report_failure
 from atlasdesk.local_state import StateCapacity
 from atlasdesk.ingestion import InvalidDocument, JobNotFound, IngestionBusy
 from atlasdesk.chat import SessionNotFound, SessionCapacityError, SessionBusy
@@ -98,6 +99,7 @@ def create_app(auth, chat, knowledge, orders, escalations, *, mode: str, readine
         try:
             ok = readiness is not None and readiness() is True
         except Exception:
+            report_failure('readiness', 'dependency_error')
             ok = False
         return JSONResponse({'status': 'ready' if ok else 'not_ready'}, status_code=200 if ok else 503)
 

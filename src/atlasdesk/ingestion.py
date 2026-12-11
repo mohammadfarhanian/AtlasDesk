@@ -15,6 +15,7 @@ from xml.etree import ElementTree as ET
 
 from pypdf import PdfReader
 from atlasdesk.documents import Page, chunk_pages
+from atlasdesk.diagnostics import report_failure
 
 MAX_FILE = 2 * 1024 * 1024
 MAX_EXPANDED = 8 * 1024 * 1024
@@ -216,10 +217,13 @@ class IngestionService:
                     raise InvalidDocument('Chunk limit')
                 n = self.store.index_revision(chunks,tenant_id=tenant,effective_from=effective_from,embedder=self.embedder_factory())
                 status,error = 'indexed',None
-            except (InvalidDocument,OSError):
-                status,error = 'failed','invalid_or_unavailable_file'
+            except (InvalidDocument, OSError):
+                status, error = 'failed', 'invalid_or_unavailable_file'
+                report_failure('ingestion', 'invalid_or_unavailable_file')
             except Exception:
-                status,error = 'failed','indexing_failed'
+                # Backend errors may include document text or a DSN. Log only the category.
+                status, error = 'failed', 'indexing_failed'
+                report_failure('ingestion', 'indexing_failed')
             with sqlite3.connect(self.jobs_path) as db:
                 db.execute('UPDATE jobs SET status=?,checksum=?,units=?,chunks=?,error=? WHERE job_id=?',(status,digest,count,n,error,job))
             return self.get(tenant,job)

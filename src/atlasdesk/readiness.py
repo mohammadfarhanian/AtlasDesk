@@ -2,7 +2,7 @@
 import json
 from datetime import date
 from urllib.request import Request, build_opener, ProxyHandler
-from atlasdesk.ollama import _NoRedirect
+from atlasdesk.ollama import OLLAMA_BASE_URL, OLLAMA_MODEL, _NoRedirect
 from atlasdesk.postgres import CURRENT
 
 
@@ -24,12 +24,12 @@ def database_ready(dsn, spec, tenants):
 
 def ollama_ready(expected_prefix='359d7dd4bcda'):
     opener = build_opener(ProxyHandler({}), _NoRedirect())
-    with opener.open(Request('http://127.0.0.1:11434/api/tags'), timeout=3) as response:
+    with opener.open(Request(OLLAMA_BASE_URL + '/api/tags'), timeout=3) as response:
         raw = response.read(1_000_001)
     if len(raw) > 1_000_000:
         return False
     models = json.loads(raw)['models']
-    return any(m.get('name') == 'qwen3:4b' and isinstance(m.get('digest'), str)
+    return any(m.get('name') == OLLAMA_MODEL and isinstance(m.get('digest'), str)
                and m['digest'].removeprefix('sha256:').startswith(expected_prefix) for m in models)
 
 
